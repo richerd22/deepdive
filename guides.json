@@ -1,8 +1,8 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 34,
- "words": 1028598,
+ "count": 35,
+ "words": 1053583,
  "guides": [
   {
    "name": "The Ticket",
@@ -178,6 +178,20 @@
    "sources": 254,
    "added": "2026-12-17",
    "image": "https://deepdive.cold.fyi/img/alarm.webp"
+  },
+  {
+   "name": "The Countdown",
+   "url": "https://countdown.cold.fyi/",
+   "number": 33,
+   "about": "Ten, nine, eight, and who thought of that.",
+   "topics": [
+    "Shows",
+    "Oddballs"
+   ],
+   "words": 23934,
+   "sources": 408,
+   "added": "2026-12-23",
+   "image": "https://deepdive.cold.fyi/img/countdown.webp"
   },
   {
    "name": "The Chime",
@@ -427,8 +441,8 @@
     "Shows",
     "Music"
    ],
-   "words": 47463,
-   "sources": 611,
+   "words": 48514,
+   "sources": 617,
    "added": "2026-10-31",
    "image": "https://deepdive.cold.fyi/img/polo.webp"
   },

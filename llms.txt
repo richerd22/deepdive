@@ -1,6 +1,6 @@
 # Deepdive
 
-> All 34 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
+> All 35 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
 
 Machine-readable list: https://deepdive.cold.fyi/guides.json
 
@@ -19,6 +19,7 @@ Machine-readable list: https://deepdive.cold.fyi/guides.json
 - [The Jingle](https://jingle.cold.fyi/): Why radio stations sing their own names. About 23,149 words.
 - [The Mic](https://mic.cold.fyi/): How microphones work, and a lot about karaoke. About 23,228 words.
 - [The Alarm](https://alarm.cold.fyi/): How cities raise the alarm, from night watchmen to your phone. About 23,394 words.
+- [The Countdown](https://countdown.cold.fyi/): Ten, nine, eight, and who thought of that. About 23,934 words.
 - [The Chime](https://chime.cold.fyi/): Sound logos, startup chords and train jingles. About 24,006 words.
 - [The Rider](https://rider.cold.fyi/): What's really in an artist rider, brown M&Ms included. About 24,316 words.
 - [The Screen](https://screen.cold.fyi/): LED walls, projection and VJs, back to the liquid light show. About 25,744 words.
@@ -37,6 +38,6 @@ Machine-readable list: https://deepdive.cold.fyi/guides.json
 - [Street Code](https://streetcode.cold.fyi/): What every mark, box, cap and sign on the street means. About 44,885 words.
 - [The Airwaves](https://airwaves.cold.fyi/): Every radio signal over a city, from FM to flight trackers. About 45,289 words.
 - [The Show File](https://showfile.cold.fyi/): How an electronic dance music show gets made, truck to sunrise. About 47,263 words.
-- [Polo](https://polo.cold.fyi/): How Coachella actually works. About 47,463 words.
+- [Polo](https://polo.cold.fyi/): How Coachella actually works. About 48,514 words.
 - [How a City Works](https://works.cold.fyi/): Water, power, traffic lights, subways, trash and 911. About 50,800 words.
 - [The Beam](https://beam.cold.fyi/): Lasers, from planetarium shows to the checkout scanner. About 65,569 words.

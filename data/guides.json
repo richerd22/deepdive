@@ -97,8 +97,8 @@
    "Music"
   ],
   "keys": "coachella festival indio billboards lineup",
-  "words": 47463,
-  "sources": 611
+  "words": 48514,
+  "sources": 617
  },
  {
   "slug": "wristband",
@@ -451,5 +451,19 @@
   "keys": "pams jam dallas radio station id wabc",
   "words": 23149,
   "sources": 294
+ },
+ {
+  "slug": "countdown",
+  "name": "The Countdown",
+  "no": 33,
+  "added": "2026-12-23",
+  "line": "Ten, nine, eight, and who thought of that.",
+  "topics": [
+   "Shows",
+   "Oddballs"
+  ],
+  "keys": "rocket launch t-minus film leader new year ball drop shot clock crosswalk timer",
+  "words": 23934,
+  "sources": 408
  }
 ]
