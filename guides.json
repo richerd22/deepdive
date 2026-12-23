@@ -1,8 +1,8 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 35,
- "words": 1053583,
+ "count": 36,
+ "words": 1078396,
  "guides": [
   {
    "name": "The Ticket",
@@ -220,6 +220,21 @@
    "sources": 213,
    "added": "2026-12-16",
    "image": "https://deepdive.cold.fyi/img/rider.webp"
+  },
+  {
+   "name": "The Laugh",
+   "url": "https://laugh.cold.fyi/",
+   "number": 34,
+   "about": "Who is laughing on that sitcom, and were they there?",
+   "topics": [
+    "Radio and TV",
+    "Shows",
+    "Sound"
+   ],
+   "words": 24813,
+   "sources": 319,
+   "added": "2026-12-23",
+   "image": "https://deepdive.cold.fyi/img/laugh.webp"
   },
   {
    "name": "The Screen",

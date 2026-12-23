@@ -1,6 +1,6 @@
 # Deepdive
 
-> All 35 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
+> All 36 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
 
 Machine-readable list: https://deepdive.cold.fyi/guides.json
 
@@ -22,6 +22,7 @@ Machine-readable list: https://deepdive.cold.fyi/guides.json
 - [The Countdown](https://countdown.cold.fyi/): Ten, nine, eight, and who thought of that. About 23,934 words.
 - [The Chime](https://chime.cold.fyi/): Sound logos, startup chords and train jingles. About 24,006 words.
 - [The Rider](https://rider.cold.fyi/): What's really in an artist rider, brown M&Ms included. About 24,316 words.
+- [The Laugh](https://laugh.cold.fyi/): Who is laughing on that sitcom, and were they there? About 24,813 words.
 - [The Screen](https://screen.cold.fyi/): LED walls, projection and VJs, back to the liquid light show. About 25,744 words.
 - [The Flyer](https://flyer.cold.fyi/): Gig posters and party flyers, letterpress to rave. About 27,154 words.
 - [The Neon](https://neon.cold.fyi/): How signs light up the world. About 27,880 words.

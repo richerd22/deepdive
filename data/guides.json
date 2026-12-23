@@ -465,5 +465,20 @@
   "keys": "rocket launch t-minus film leader new year ball drop shot clock crosswalk timer",
   "words": 23934,
   "sources": 408
+ },
+ {
+  "slug": "laugh",
+  "name": "The Laugh",
+  "no": 34,
+  "added": "2026-12-23",
+  "line": "Who is laughing on that sitcom, and were they there?",
+  "topics": [
+   "Radio and TV",
+   "Shows",
+   "Sound"
+  ],
+  "keys": "laugh track canned laughter sitcom laff box studio audience applause sign claque warm-up",
+  "words": 24813,
+  "sources": 319
  }
 ]
