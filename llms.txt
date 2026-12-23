@@ -1,0 +1,42 @@
+# Deepdive
+
+> All 34 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
+
+Machine-readable list: https://deepdive.cold.fyi/guides.json
+
+## Guides
+
+- [The Ticket](https://tickets.cold.fyi/): How a concert ticket gets to a fan, and who takes a cut on the way. About 4,861 words.
+- [Office of Pen Amnesty](https://penamnesty.cold.fyi/): Drug rep pens, pill clocks and why they vanished. About 10,918 words.
+- [The Merch](https://merch.cold.fyi/): The band T-shirt economy. About 15,161 words.
+- [The Split](https://split.cold.fyi/): How a song gets paid. About 15,372 words.
+- [The Hold](https://hold.cold.fyi/): Hold music: the patent, Muzak and the song you can't escape. About 21,142 words.
+- [The Library](https://library.cold.fyi/): The anonymous records behind TV themes and hip-hop samples. About 21,524 words.
+- [The Fog](https://fog.cold.fyi/): Fog, haze and dry ice, and why a beam needs them. About 21,719 words.
+- [The Test Card](https://testcard.cold.fyi/): What TV showed when nothing was on. About 21,911 words.
+- [The Run](https://run.cold.fyi/): How touring works: the van, the deals, settlement night. About 21,959 words.
+- [The Truck](https://truck.cold.fyi/): Ice cream truck music, and why it goes quiet at the curb. About 22,189 words.
+- [The Jingle](https://jingle.cold.fyi/): Why radio stations sing their own names. About 23,149 words.
+- [The Mic](https://mic.cold.fyi/): How microphones work, and a lot about karaoke. About 23,228 words.
+- [The Alarm](https://alarm.cold.fyi/): How cities raise the alarm, from night watchmen to your phone. About 23,394 words.
+- [The Chime](https://chime.cold.fyi/): Sound logos, startup chords and train jingles. About 24,006 words.
+- [The Rider](https://rider.cold.fyi/): What's really in an artist rider, brown M&Ms included. About 24,316 words.
+- [The Screen](https://screen.cold.fyi/): LED walls, projection and VJs, back to the liquid light show. About 25,744 words.
+- [The Flyer](https://flyer.cold.fyi/): Gig posters and party flyers, letterpress to rave. About 27,154 words.
+- [The Neon](https://neon.cold.fyi/): How signs light up the world. About 27,880 words.
+- [The Groove](https://groove.cold.fyi/): How a vinyl record is made, pressed, played and collected. About 28,884 words.
+- [The Tape](https://tape.cold.fyi/): Cassettes, mixtapes, 8-tracks and VHS. About 30,294 words.
+- [The Stack](https://stack.cold.fyi/): Sound systems, Kingston to London, and why bass goes through walls. About 32,895 words.
+- [Last Call](https://lastcall.cold.fyi/): How nightlife works, from closing time to getting home. About 33,124 words.
+- [The Radio Wheel](https://radiowheel.cold.fyi/): Every GTA radio station, song, host and talk show. About 33,917 words.
+- [The Wristband](https://wristband.cold.fyi/): How music festivals work, from Newport to Tomorrowland. About 34,404 words.
+- [The Flip](https://flip.cold.fyi/): How sampling works: the breaks, the machines and the lawsuits. About 35,873 words.
+- [The Exit](https://exit.cold.fyi/): A love letter to the American highway exit. About 37,946 words.
+- [The Finale](https://finale.cold.fyi/): Fireworks and stage pyro: the chemistry, the shows, the disasters. About 41,537 words.
+- [The Noise](https://noise.cold.fyi/): Every sound in a city, from sirens to the hum at 2 a.m. About 42,828 words.
+- [Street Code](https://streetcode.cold.fyi/): What every mark, box, cap and sign on the street means. About 44,885 words.
+- [The Airwaves](https://airwaves.cold.fyi/): Every radio signal over a city, from FM to flight trackers. About 45,289 words.
+- [The Show File](https://showfile.cold.fyi/): How an electronic dance music show gets made, truck to sunrise. About 47,263 words.
+- [Polo](https://polo.cold.fyi/): How Coachella actually works. About 47,463 words.
+- [How a City Works](https://works.cold.fyi/): Water, power, traffic lights, subways, trash and 911. About 50,800 words.
+- [The Beam](https://beam.cold.fyi/): Lasers, from planetarium shows to the checkout scanner. About 65,569 words.

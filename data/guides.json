@@ -1,0 +1,455 @@
+[
+ {
+  "slug": "penamnesty",
+  "name": "Office of Pen Amnesty",
+  "no": 1,
+  "added": "2026-10-11",
+  "line": "Drug rep pens, pill clocks and why they vanished.",
+  "topics": [
+   "Oddballs"
+  ],
+  "keys": "pharma swag viagra mugs merch doctors",
+  "words": 10918
+ },
+ {
+  "slug": "showfile",
+  "name": "The Show File",
+  "no": 2,
+  "added": "2026-10-11",
+  "line": "How an electronic dance music show gets made, truck to sunrise.",
+  "topics": [
+   "Shows"
+  ],
+  "keys": "edm rave cdj led lasers stage crew booth lighting",
+  "words": 47263
+ },
+ {
+  "slug": "works",
+  "name": "How a City Works",
+  "no": 3,
+  "added": "2026-10-14",
+  "line": "Water, power, traffic lights, subways, trash and 911.",
+  "topics": [
+   "City"
+  ],
+  "keys": "infrastructure sewer grid utilities garbage",
+  "words": 50800
+ },
+ {
+  "slug": "streetcode",
+  "name": "Street Code",
+  "no": 4,
+  "added": "2026-10-14",
+  "line": "What every mark, box, cap and sign on the street means.",
+  "topics": [
+   "City"
+  ],
+  "keys": "manhole hydrant spray paint markings signs crosswalk",
+  "words": 44885
+ },
+ {
+  "slug": "airwaves",
+  "name": "The Airwaves",
+  "no": 5,
+  "added": "2026-10-14",
+  "line": "Every radio signal over a city, from FM to flight trackers.",
+  "topics": [
+   "City",
+   "Radio and TV"
+  ],
+  "keys": "5g spectrum scanner ads-b gps antenna",
+  "words": 45289
+ },
+ {
+  "slug": "tickets",
+  "name": "The Ticket",
+  "no": null,
+  "added": "2026-10-19",
+  "line": "How a concert ticket gets to a fan, and who takes a cut on the way.",
+  "topics": [
+   "Music",
+   "Shows"
+  ],
+  "keys": "ticketmaster fees resale scalping concert",
+  "words": 4861
+ },
+ {
+  "slug": "noise",
+  "name": "The Noise",
+  "no": 6,
+  "added": "2026-10-22",
+  "line": "Every sound in a city, from sirens to the hum at 2 a.m.",
+  "topics": [
+   "City",
+   "Sound"
+  ],
+  "keys": "decibels 311 complaints siren traffic hum",
+  "words": 42828
+ },
+ {
+  "slug": "polo",
+  "name": "Polo",
+  "no": null,
+  "added": "2026-10-31",
+  "line": "How Coachella actually works.",
+  "topics": [
+   "Shows",
+   "Music"
+  ],
+  "keys": "coachella festival indio billboards lineup",
+  "words": 47463,
+  "sources": 611
+ },
+ {
+  "slug": "wristband",
+  "name": "The Wristband",
+  "no": 7,
+  "added": "2026-11-05",
+  "line": "How music festivals work, from Newport to Tomorrowland.",
+  "topics": [
+   "Shows",
+   "Music"
+  ],
+  "keys": "festival camping lineup glastonbury",
+  "words": 34404
+ },
+ {
+  "slug": "lastcall",
+  "name": "Last Call",
+  "no": 8,
+  "added": "2026-11-05",
+  "line": "How nightlife works, from closing time to getting home.",
+  "topics": [
+   "City",
+   "Shows"
+  ],
+  "keys": "clubs bars closing time liquor nightlife bouncer",
+  "words": 33124
+ },
+ {
+  "slug": "groove",
+  "name": "The Groove",
+  "no": 9,
+  "added": "2026-11-12",
+  "line": "How a vinyl record is made, pressed, played and collected.",
+  "topics": [
+   "Music",
+   "Sound"
+  ],
+  "keys": "vinyl record pressing plant turntable lp",
+  "words": 28884,
+  "sources": 200
+ },
+ {
+  "slug": "radiowheel",
+  "name": "The Radio Wheel",
+  "no": 10,
+  "added": "2026-11-15",
+  "line": "Every GTA radio station, song, host and talk show.",
+  "topics": [
+   "Music",
+   "Radio and TV"
+  ],
+  "keys": "grand theft auto rockstar gta 6 soundtrack games",
+  "words": 33917,
+  "sources": 330
+ },
+ {
+  "slug": "flip",
+  "name": "The Flip",
+  "no": 11,
+  "added": "2026-11-19",
+  "line": "How sampling works: the breaks, the machines and the lawsuits.",
+  "topics": [
+   "Music"
+  ],
+  "keys": "sampling hip-hop mpc clearance copyright amen break",
+  "words": 35873,
+  "sources": 380
+ },
+ {
+  "slug": "beam",
+  "name": "The Beam",
+  "no": 12,
+  "added": "2026-11-23",
+  "line": "Lasers, from planetarium shows to the checkout scanner.",
+  "topics": [
+   "Shows"
+  ],
+  "keys": "laser light show planetarium fda variance",
+  "words": 65569,
+  "sources": 475
+ },
+ {
+  "slug": "finale",
+  "name": "The Finale",
+  "no": 13,
+  "added": "2026-11-26",
+  "line": "Fireworks and stage pyro: the chemistry, the shows, the disasters.",
+  "topics": [
+   "Shows"
+  ],
+  "keys": "fireworks pyrotechnics july 4 sparks flames",
+  "words": 41537,
+  "sources": 245
+ },
+ {
+  "slug": "exit",
+  "name": "The Exit",
+  "no": 14,
+  "added": "2026-12-03",
+  "line": "A love letter to the American highway exit.",
+  "topics": [
+   "Oddballs"
+  ],
+  "keys": "hotels motel strip mall road trip gas station mall",
+  "words": 37946,
+  "sources": 298
+ },
+ {
+  "slug": "run",
+  "name": "The Run",
+  "no": 15,
+  "added": "2026-12-03",
+  "line": "How touring works: the van, the deals, settlement night.",
+  "topics": [
+   "Music",
+   "Shows"
+  ],
+  "keys": "tour bus booking agent merch band",
+  "words": 21959,
+  "sources": 157
+ },
+ {
+  "slug": "stack",
+  "name": "The Stack",
+  "no": 16,
+  "added": "2026-12-10",
+  "line": "Sound systems, Kingston to London, and why bass goes through walls.",
+  "topics": [
+   "Sound",
+   "Shows"
+  ],
+  "keys": "speakers subwoofer pa reggae amplifier line array",
+  "words": 32895,
+  "sources": 287
+ },
+ {
+  "slug": "flyer",
+  "name": "The Flyer",
+  "no": 17,
+  "added": "2026-12-10",
+  "line": "Gig posters and party flyers, letterpress to rave.",
+  "topics": [
+   "Music",
+   "Shows"
+  ],
+  "keys": "poster fillmore punk rave design print",
+  "words": 27154,
+  "sources": 307
+ },
+ {
+  "slug": "split",
+  "name": "The Split",
+  "no": 18,
+  "added": "2026-12-10",
+  "line": "How a song gets paid.",
+  "topics": [
+   "Music"
+  ],
+  "keys": "royalties publishing ascap bmi streaming money",
+  "words": 15372,
+  "sources": 116
+ },
+ {
+  "slug": "merch",
+  "name": "The Merch",
+  "no": 19,
+  "added": "2026-12-10",
+  "line": "The band T-shirt economy.",
+  "topics": [
+   "Music"
+  ],
+  "keys": "t-shirt bootleg tour merch table",
+  "words": 15161,
+  "sources": 105
+ },
+ {
+  "slug": "neon",
+  "name": "The Neon",
+  "no": 20,
+  "added": "2026-12-16",
+  "line": "How signs light up the world.",
+  "topics": [
+   "City"
+  ],
+  "keys": "neon sign las vegas times square sign painter ghost sign",
+  "words": 27880,
+  "sources": 219
+ },
+ {
+  "slug": "tape",
+  "name": "The Tape",
+  "no": 21,
+  "added": "2026-12-16",
+  "line": "Cassettes, mixtapes, 8-tracks and VHS.",
+  "topics": [
+   "Music",
+   "Sound"
+  ],
+  "keys": "magnetic tape cassette walkman reel mixtape vhs",
+  "words": 30294,
+  "sources": 266
+ },
+ {
+  "slug": "screen",
+  "name": "The Screen",
+  "no": 22,
+  "added": "2026-12-16",
+  "line": "LED walls, projection and VJs, back to the liquid light show.",
+  "topics": [
+   "Shows"
+  ],
+  "keys": "led wall projection mapping vj resolume visuals",
+  "words": 25744,
+  "sources": 324
+ },
+ {
+  "slug": "rider",
+  "name": "The Rider",
+  "no": 23,
+  "added": "2026-12-16",
+  "line": "What's really in an artist rider, brown M&Ms included.",
+  "topics": [
+   "Shows",
+   "Music"
+  ],
+  "keys": "hospitality tech rider van halen backstage",
+  "words": 24316,
+  "sources": 213
+ },
+ {
+  "slug": "alarm",
+  "name": "The Alarm",
+  "no": 24,
+  "added": "2026-12-17",
+  "line": "How cities raise the alarm, from night watchmen to your phone.",
+  "topics": [
+   "City",
+   "Sound"
+  ],
+  "keys": "fire alarm box siren 911 telegraph emergency",
+  "words": 23394,
+  "sources": 254
+ },
+ {
+  "slug": "fog",
+  "name": "The Fog",
+  "no": 25,
+  "added": "2026-12-17",
+  "line": "Fog, haze and dry ice, and why a beam needs them.",
+  "topics": [
+   "Shows"
+  ],
+  "keys": "haze fog machine co2 low fog stage",
+  "words": 21719,
+  "sources": 218
+ },
+ {
+  "slug": "mic",
+  "name": "The Mic",
+  "no": 26,
+  "added": "2026-12-17",
+  "line": "How microphones work, and a lot about karaoke.",
+  "topics": [
+   "Sound",
+   "Music"
+  ],
+  "keys": "microphone sm58 karaoke condenser ribbon",
+  "words": 23228,
+  "sources": 237
+ },
+ {
+  "slug": "hold",
+  "name": "The Hold",
+  "no": 27,
+  "added": "2026-12-17",
+  "line": "Hold music: the patent, Muzak and the song you can't escape.",
+  "topics": [
+   "Sound",
+   "Radio and TV"
+  ],
+  "keys": "on hold muzak elevator music phone opus",
+  "words": 21142,
+  "sources": 198
+ },
+ {
+  "slug": "library",
+  "name": "The Library",
+  "no": 28,
+  "added": "2026-12-22",
+  "line": "The anonymous records behind TV themes and hip-hop samples.",
+  "topics": [
+   "Music",
+   "Radio and TV"
+  ],
+  "keys": "library music production music kpm de wolfe",
+  "words": 21524,
+  "sources": 201
+ },
+ {
+  "slug": "chime",
+  "name": "The Chime",
+  "no": 29,
+  "added": "2026-12-23",
+  "line": "Sound logos, startup chords and train jingles.",
+  "topics": [
+   "Sound",
+   "Radio and TV"
+  ],
+  "keys": "nbc chimes intel netflix windows startup thx transit",
+  "words": 24006,
+  "sources": 392
+ },
+ {
+  "slug": "testcard",
+  "name": "The Test Card",
+  "no": 30,
+  "added": "2026-12-23",
+  "line": "What TV showed when nothing was on.",
+  "topics": [
+   "Radio and TV"
+  ],
+  "keys": "color bars indian-head sign-off anthem bbc",
+  "words": 21911,
+  "sources": 342
+ },
+ {
+  "slug": "truck",
+  "name": "The Truck",
+  "no": 31,
+  "added": "2026-12-23",
+  "line": "Ice cream truck music, and why it goes quiet at the curb.",
+  "topics": [
+   "Sound",
+   "City"
+  ],
+  "keys": "ice cream mister softee good humor turkey in the straw",
+  "words": 22189,
+  "sources": 319
+ },
+ {
+  "slug": "jingle",
+  "name": "The Jingle",
+  "no": 32,
+  "added": "2026-12-23",
+  "line": "Why radio stations sing their own names.",
+  "topics": [
+   "Radio and TV",
+   "Music"
+  ],
+  "keys": "pams jam dallas radio station id wabc",
+  "words": 23149,
+  "sources": 294
+ }
+]

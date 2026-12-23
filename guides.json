@@ -1,0 +1,461 @@
+{
+ "name": "Deepdive",
+ "url": "https://deepdive.cold.fyi/",
+ "count": 34,
+ "words": 1028598,
+ "guides": [
+  {
+   "name": "The Ticket",
+   "url": "https://tickets.cold.fyi/",
+   "number": null,
+   "about": "How a concert ticket gets to a fan, and who takes a cut on the way.",
+   "topics": [
+    "Music",
+    "Shows"
+   ],
+   "words": 4861,
+   "added": "2026-10-19",
+   "image": "https://deepdive.cold.fyi/img/tickets.webp"
+  },
+  {
+   "name": "Office of Pen Amnesty",
+   "url": "https://penamnesty.cold.fyi/",
+   "number": 1,
+   "about": "Drug rep pens, pill clocks and why they vanished.",
+   "topics": [
+    "Oddballs"
+   ],
+   "words": 10918,
+   "added": "2026-10-11",
+   "image": "https://deepdive.cold.fyi/img/penamnesty.webp"
+  },
+  {
+   "name": "The Merch",
+   "url": "https://merch.cold.fyi/",
+   "number": 19,
+   "about": "The band T-shirt economy.",
+   "topics": [
+    "Music"
+   ],
+   "words": 15161,
+   "sources": 105,
+   "added": "2026-12-10",
+   "image": "https://deepdive.cold.fyi/img/merch.webp"
+  },
+  {
+   "name": "The Split",
+   "url": "https://split.cold.fyi/",
+   "number": 18,
+   "about": "How a song gets paid.",
+   "topics": [
+    "Music"
+   ],
+   "words": 15372,
+   "sources": 116,
+   "added": "2026-12-10",
+   "image": "https://deepdive.cold.fyi/img/split.webp"
+  },
+  {
+   "name": "The Hold",
+   "url": "https://hold.cold.fyi/",
+   "number": 27,
+   "about": "Hold music: the patent, Muzak and the song you can't escape.",
+   "topics": [
+    "Sound",
+    "Radio and TV"
+   ],
+   "words": 21142,
+   "sources": 198,
+   "added": "2026-12-17",
+   "image": "https://deepdive.cold.fyi/img/hold.webp"
+  },
+  {
+   "name": "The Library",
+   "url": "https://library.cold.fyi/",
+   "number": 28,
+   "about": "The anonymous records behind TV themes and hip-hop samples.",
+   "topics": [
+    "Music",
+    "Radio and TV"
+   ],
+   "words": 21524,
+   "sources": 201,
+   "added": "2026-12-22",
+   "image": "https://deepdive.cold.fyi/img/library.webp"
+  },
+  {
+   "name": "The Fog",
+   "url": "https://fog.cold.fyi/",
+   "number": 25,
+   "about": "Fog, haze and dry ice, and why a beam needs them.",
+   "topics": [
+    "Shows"
+   ],
+   "words": 21719,
+   "sources": 218,
+   "added": "2026-12-17",
+   "image": "https://deepdive.cold.fyi/img/fog.webp"
+  },
+  {
+   "name": "The Test Card",
+   "url": "https://testcard.cold.fyi/",
+   "number": 30,
+   "about": "What TV showed when nothing was on.",
+   "topics": [
+    "Radio and TV"
+   ],
+   "words": 21911,
+   "sources": 342,
+   "added": "2026-12-23",
+   "image": "https://deepdive.cold.fyi/img/testcard.webp"
+  },
+  {
+   "name": "The Run",
+   "url": "https://run.cold.fyi/",
+   "number": 15,
+   "about": "How touring works: the van, the deals, settlement night.",
+   "topics": [
+    "Music",
+    "Shows"
+   ],
+   "words": 21959,
+   "sources": 157,
+   "added": "2026-12-03",
+   "image": "https://deepdive.cold.fyi/img/run.webp"
+  },
+  {
+   "name": "The Truck",
+   "url": "https://truck.cold.fyi/",
+   "number": 31,
+   "about": "Ice cream truck music, and why it goes quiet at the curb.",
+   "topics": [
+    "Sound",
+    "City"
+   ],
+   "words": 22189,
+   "sources": 319,
+   "added": "2026-12-23",
+   "image": "https://deepdive.cold.fyi/img/truck.webp"
+  },
+  {
+   "name": "The Jingle",
+   "url": "https://jingle.cold.fyi/",
+   "number": 32,
+   "about": "Why radio stations sing their own names.",
+   "topics": [
+    "Radio and TV",
+    "Music"
+   ],
+   "words": 23149,
+   "sources": 294,
+   "added": "2026-12-23",
+   "image": "https://deepdive.cold.fyi/img/jingle.webp"
+  },
+  {
+   "name": "The Mic",
+   "url": "https://mic.cold.fyi/",
+   "number": 26,
+   "about": "How microphones work, and a lot about karaoke.",
+   "topics": [
+    "Sound",
+    "Music"
+   ],
+   "words": 23228,
+   "sources": 237,
+   "added": "2026-12-17",
+   "image": "https://deepdive.cold.fyi/img/mic.webp"
+  },
+  {
+   "name": "The Alarm",
+   "url": "https://alarm.cold.fyi/",
+   "number": 24,
+   "about": "How cities raise the alarm, from night watchmen to your phone.",
+   "topics": [
+    "City",
+    "Sound"
+   ],
+   "words": 23394,
+   "sources": 254,
+   "added": "2026-12-17",
+   "image": "https://deepdive.cold.fyi/img/alarm.webp"
+  },
+  {
+   "name": "The Chime",
+   "url": "https://chime.cold.fyi/",
+   "number": 29,
+   "about": "Sound logos, startup chords and train jingles.",
+   "topics": [
+    "Sound",
+    "Radio and TV"
+   ],
+   "words": 24006,
+   "sources": 392,
+   "added": "2026-12-23",
+   "image": "https://deepdive.cold.fyi/img/chime.webp"
+  },
+  {
+   "name": "The Rider",
+   "url": "https://rider.cold.fyi/",
+   "number": 23,
+   "about": "What's really in an artist rider, brown M&Ms included.",
+   "topics": [
+    "Shows",
+    "Music"
+   ],
+   "words": 24316,
+   "sources": 213,
+   "added": "2026-12-16",
+   "image": "https://deepdive.cold.fyi/img/rider.webp"
+  },
+  {
+   "name": "The Screen",
+   "url": "https://screen.cold.fyi/",
+   "number": 22,
+   "about": "LED walls, projection and VJs, back to the liquid light show.",
+   "topics": [
+    "Shows"
+   ],
+   "words": 25744,
+   "sources": 324,
+   "added": "2026-12-16",
+   "image": "https://deepdive.cold.fyi/img/screen.webp"
+  },
+  {
+   "name": "The Flyer",
+   "url": "https://flyer.cold.fyi/",
+   "number": 17,
+   "about": "Gig posters and party flyers, letterpress to rave.",
+   "topics": [
+    "Music",
+    "Shows"
+   ],
+   "words": 27154,
+   "sources": 307,
+   "added": "2026-12-10",
+   "image": "https://deepdive.cold.fyi/img/flyer.webp"
+  },
+  {
+   "name": "The Neon",
+   "url": "https://neon.cold.fyi/",
+   "number": 20,
+   "about": "How signs light up the world.",
+   "topics": [
+    "City"
+   ],
+   "words": 27880,
+   "sources": 219,
+   "added": "2026-12-16",
+   "image": "https://deepdive.cold.fyi/img/neon.webp"
+  },
+  {
+   "name": "The Groove",
+   "url": "https://groove.cold.fyi/",
+   "number": 9,
+   "about": "How a vinyl record is made, pressed, played and collected.",
+   "topics": [
+    "Music",
+    "Sound"
+   ],
+   "words": 28884,
+   "sources": 200,
+   "added": "2026-11-12",
+   "image": "https://deepdive.cold.fyi/img/groove.webp"
+  },
+  {
+   "name": "The Tape",
+   "url": "https://tape.cold.fyi/",
+   "number": 21,
+   "about": "Cassettes, mixtapes, 8-tracks and VHS.",
+   "topics": [
+    "Music",
+    "Sound"
+   ],
+   "words": 30294,
+   "sources": 266,
+   "added": "2026-12-16",
+   "image": "https://deepdive.cold.fyi/img/tape.webp"
+  },
+  {
+   "name": "The Stack",
+   "url": "https://stack.cold.fyi/",
+   "number": 16,
+   "about": "Sound systems, Kingston to London, and why bass goes through walls.",
+   "topics": [
+    "Sound",
+    "Shows"
+   ],
+   "words": 32895,
+   "sources": 287,
+   "added": "2026-12-10",
+   "image": "https://deepdive.cold.fyi/img/stack.webp"
+  },
+  {
+   "name": "Last Call",
+   "url": "https://lastcall.cold.fyi/",
+   "number": 8,
+   "about": "How nightlife works, from closing time to getting home.",
+   "topics": [
+    "City",
+    "Shows"
+   ],
+   "words": 33124,
+   "added": "2026-11-05",
+   "image": "https://deepdive.cold.fyi/img/lastcall.webp"
+  },
+  {
+   "name": "The Radio Wheel",
+   "url": "https://radiowheel.cold.fyi/",
+   "number": 10,
+   "about": "Every GTA radio station, song, host and talk show.",
+   "topics": [
+    "Music",
+    "Radio and TV"
+   ],
+   "words": 33917,
+   "sources": 330,
+   "added": "2026-11-15",
+   "image": "https://deepdive.cold.fyi/img/radiowheel.webp"
+  },
+  {
+   "name": "The Wristband",
+   "url": "https://wristband.cold.fyi/",
+   "number": 7,
+   "about": "How music festivals work, from Newport to Tomorrowland.",
+   "topics": [
+    "Shows",
+    "Music"
+   ],
+   "words": 34404,
+   "added": "2026-11-05",
+   "image": "https://deepdive.cold.fyi/img/wristband.webp"
+  },
+  {
+   "name": "The Flip",
+   "url": "https://flip.cold.fyi/",
+   "number": 11,
+   "about": "How sampling works: the breaks, the machines and the lawsuits.",
+   "topics": [
+    "Music"
+   ],
+   "words": 35873,
+   "sources": 380,
+   "added": "2026-11-19",
+   "image": "https://deepdive.cold.fyi/img/flip.webp"
+  },
+  {
+   "name": "The Exit",
+   "url": "https://exit.cold.fyi/",
+   "number": 14,
+   "about": "A love letter to the American highway exit.",
+   "topics": [
+    "Oddballs"
+   ],
+   "words": 37946,
+   "sources": 298,
+   "added": "2026-12-03",
+   "image": "https://deepdive.cold.fyi/img/exit.webp"
+  },
+  {
+   "name": "The Finale",
+   "url": "https://finale.cold.fyi/",
+   "number": 13,
+   "about": "Fireworks and stage pyro: the chemistry, the shows, the disasters.",
+   "topics": [
+    "Shows"
+   ],
+   "words": 41537,
+   "sources": 245,
+   "added": "2026-11-26",
+   "image": "https://deepdive.cold.fyi/img/finale.webp"
+  },
+  {
+   "name": "The Noise",
+   "url": "https://noise.cold.fyi/",
+   "number": 6,
+   "about": "Every sound in a city, from sirens to the hum at 2 a.m.",
+   "topics": [
+    "City",
+    "Sound"
+   ],
+   "words": 42828,
+   "added": "2026-10-22",
+   "image": "https://deepdive.cold.fyi/img/noise.webp"
+  },
+  {
+   "name": "Street Code",
+   "url": "https://streetcode.cold.fyi/",
+   "number": 4,
+   "about": "What every mark, box, cap and sign on the street means.",
+   "topics": [
+    "City"
+   ],
+   "words": 44885,
+   "added": "2026-10-14",
+   "image": "https://deepdive.cold.fyi/img/streetcode.webp"
+  },
+  {
+   "name": "The Airwaves",
+   "url": "https://airwaves.cold.fyi/",
+   "number": 5,
+   "about": "Every radio signal over a city, from FM to flight trackers.",
+   "topics": [
+    "City",
+    "Radio and TV"
+   ],
+   "words": 45289,
+   "added": "2026-10-14",
+   "image": "https://deepdive.cold.fyi/img/airwaves.webp"
+  },
+  {
+   "name": "The Show File",
+   "url": "https://showfile.cold.fyi/",
+   "number": 2,
+   "about": "How an electronic dance music show gets made, truck to sunrise.",
+   "topics": [
+    "Shows"
+   ],
+   "words": 47263,
+   "added": "2026-10-11",
+   "image": "https://deepdive.cold.fyi/img/showfile.webp"
+  },
+  {
+   "name": "Polo",
+   "url": "https://polo.cold.fyi/",
+   "number": null,
+   "about": "How Coachella actually works.",
+   "topics": [
+    "Shows",
+    "Music"
+   ],
+   "words": 47463,
+   "sources": 611,
+   "added": "2026-10-31",
+   "image": "https://deepdive.cold.fyi/img/polo.webp"
+  },
+  {
+   "name": "How a City Works",
+   "url": "https://works.cold.fyi/",
+   "number": 3,
+   "about": "Water, power, traffic lights, subways, trash and 911.",
+   "topics": [
+    "City"
+   ],
+   "words": 50800,
+   "added": "2026-10-14",
+   "image": "https://deepdive.cold.fyi/img/works.webp"
+  },
+  {
+   "name": "The Beam",
+   "url": "https://beam.cold.fyi/",
+   "number": 12,
+   "about": "Lasers, from planetarium shows to the checkout scanner.",
+   "topics": [
+    "Shows"
+   ],
+   "words": 65569,
+   "sources": 475,
+   "added": "2026-11-23",
+   "image": "https://deepdive.cold.fyi/img/beam.webp"
+  }
+ ]
+}
