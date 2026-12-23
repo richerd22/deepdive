@@ -480,5 +480,19 @@
   "keys": "laugh track canned laughter sitcom laff box studio audience applause sign claque warm-up",
   "words": 24813,
   "sources": 319
+ },
+ {
+  "slug": "banned",
+  "name": "Banned in Boston",
+  "no": 35,
+  "added": "2026-12-23",
+  "line": "The brothel law isn't one. The goldfish law is.",
+  "topics": [
+   "City",
+   "Oddballs"
+  ],
+  "keys": "boston massachusetts weird laws brothel happy hour blue laws jaywalking censorship banned books puritans",
+  "words": 26067,
+  "sources": 451
  }
 ]

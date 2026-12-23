@@ -1,8 +1,8 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 36,
- "words": 1078396,
+ "count": 37,
+ "words": 1104463,
  "guides": [
   {
    "name": "The Ticket",
@@ -248,6 +248,20 @@
    "sources": 324,
    "added": "2026-12-16",
    "image": "https://deepdive.cold.fyi/img/screen.webp"
+  },
+  {
+   "name": "Banned in Boston",
+   "url": "https://banned.cold.fyi/",
+   "number": 35,
+   "about": "The brothel law isn't one. The goldfish law is.",
+   "topics": [
+    "City",
+    "Oddballs"
+   ],
+   "words": 26067,
+   "sources": 451,
+   "added": "2026-12-23",
+   "image": "https://deepdive.cold.fyi/img/banned.webp"
   },
   {
    "name": "The Flyer",
