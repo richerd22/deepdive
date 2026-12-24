@@ -1,8 +1,8 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 37,
- "words": 1104463,
+ "count": 38,
+ "words": 1125529,
  "guides": [
   {
    "name": "The Ticket",
@@ -54,6 +54,21 @@
    "sources": 116,
    "added": "2026-12-10",
    "image": "https://deepdive.cold.fyi/img/split.webp"
+  },
+  {
+   "name": "The Mirror Ball",
+   "url": "https://mirrorball.cold.fyi/",
+   "number": 36,
+   "about": "Every spot on the wall is a tiny picture of the lamp.",
+   "topics": [
+    "Shows",
+    "Oddballs",
+    "Music"
+   ],
+   "words": 21066,
+   "sources": 325,
+   "added": "2026-12-23",
+   "image": "https://deepdive.cold.fyi/img/mirrorball.webp"
   },
   {
    "name": "The Hold",

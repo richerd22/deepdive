@@ -494,5 +494,20 @@
   "keys": "boston massachusetts weird laws brothel happy hour blue laws jaywalking censorship banned books puritans",
   "words": 26067,
   "sources": 451
+ },
+ {
+  "slug": "mirrorball",
+  "name": "The Mirror Ball",
+  "no": 36,
+  "added": "2026-12-23",
+  "line": "Every spot on the wall is a tiny picture of the lamp.",
+  "topics": [
+   "Shows",
+   "Oddballs",
+   "Music"
+  ],
+  "keys": "disco ball mirror ball glitter ball nightclub studio 54 the loft pinspot louisville omega disco lighting satellite",
+  "words": 21066,
+  "sources": 325
  }
 ]

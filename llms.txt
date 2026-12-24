@@ -1,6 +1,6 @@
 # Deepdive
 
-> All 37 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
+> All 38 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
 
 Machine-readable list: https://deepdive.cold.fyi/guides.json
 
@@ -10,6 +10,7 @@ Machine-readable list: https://deepdive.cold.fyi/guides.json
 - [Office of Pen Amnesty](https://penamnesty.cold.fyi/): Drug rep pens, pill clocks and why they vanished. About 10,918 words.
 - [The Merch](https://merch.cold.fyi/): The band T-shirt economy. About 15,161 words.
 - [The Split](https://split.cold.fyi/): How a song gets paid. About 15,372 words.
+- [The Mirror Ball](https://mirrorball.cold.fyi/): Every spot on the wall is a tiny picture of the lamp. About 21,066 words.
 - [The Hold](https://hold.cold.fyi/): Hold music: the patent, Muzak and the song you can't escape. About 21,142 words.
 - [The Library](https://library.cold.fyi/): The anonymous records behind TV themes and hip-hop samples. About 21,524 words.
 - [The Fog](https://fog.cold.fyi/): Fog, haze and dry ice, and why a beam needs them. About 21,719 words.
