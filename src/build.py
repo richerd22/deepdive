@@ -4,6 +4,7 @@
 import html, json, os, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, R + "/src")
 import meta_pixel
+import about_note  # noqa: E402
 E = lambda s: html.escape(str(s), quote=True)
 U = "https://deepdive.cold.fyi"
 G = sorted(json.load(open(R + "/data/guides.json", encoding="utf-8")), key=lambda g: (g["words"], g["slug"]))
@@ -32,7 +33,7 @@ def page(title, desc, body, path="/", ld=None, js=True):
          f'<meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{U}{path}"><meta property="og:image" content="{U}/og.png"><meta name="twitter:card" content="summary_large_image">'
          f'<link rel="icon" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="application/json" href="/guides.json"><link rel="preload" href="/fonts/dela-gothic-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><style>{css}</style>'
          + (f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else "") + f'</head><body>{body}' + (f"<script>{app}</script>" if js else "") + "</body></html>")
-    return meta_pixel.inject(h, "2368576097306858")[0]
+    return about_note.inject(meta_pixel.inject(h, "2368576097306858")[0], "deepdive")
 FOOT = '<p><a href="https://map.cold.fyi/">Everything else</a> · <a href="/guides.json">JSON</a> · <a href="mailto:hello@thirdpolararch.com?subject=Deepdive">hello@thirdpolararch.com</a></p><p>made with &lt;3 in Boston, MA by <a href="https://thirdpolararch.com">Third Polar Arch</a></p>'
 AIR = f'<div class="air"><div class="in top"><a href="https://cold.fyi/">cold.fyi</a></div><div class="sun"></div>{SCENE}</div>'
 WAVE = '<svg class="surf" viewBox="0 0 1200 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14' + "".join(f"q25-{12 if k % 2 else 8} 50 0t50 0" for k in range(12)) + 'V26H0z" fill="#37c6d6"/></svg><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="wob" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".006 .045" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="wob2" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".012 .13" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="8" xChannelSelector="R" yChannelSelector="G"/></filter></svg>'
