@@ -554,5 +554,63 @@
   "keys": "ringtone nokia tune gran vals crazy frog jamba jamster marimba iphone ringback caller tune polyphonic rtttl telephone bell mosquito tone over the horizon",
   "words": 23895,
   "sources": 277
+ },
+ {
+  "slug": "announcer",
+  "name": "The Announcer",
+  "no": 40,
+  "added": "2026-12-24",
+  "line": "Somebody stood in a booth and said every number.",
+  "topics": [
+   "Sound",
+   "City",
+   "Oddballs"
+  ],
+  "keys": "announcer mind the gap embankment speaking clock train announcement airport voice siri alexa satnav gps bitching betty scotrail iona text to speech voice actor stand clear of the closing doors",
+  "words": 14990,
+  "sources": 318
+ },
+ {
+  "slug": "ghostlight",
+  "name": "The Ghost Light",
+  "no": 41,
+  "added": "2026-12-24",
+  "line": "Leave one on. Nobody agrees why.",
+  "topics": [
+   "Shows",
+   "Oddballs"
+  ],
+  "keys": "ghost light theater superstition macbeth scottish play break a leg whistling iroquois fire safety curtain panic bar limelight gaslight haunted theater stage manager calls merde",
+  "words": 17886,
+  "sources": 291
+ },
+ {
+  "slug": "organ",
+  "name": "The Organ",
+  "no": 42,
+  "added": "2026-12-24",
+  "line": "An organist once got thrown out for playing Three Blind Mice.",
+  "topics": [
+   "Music",
+   "Sound",
+   "Shows"
+  ],
+  "keys": "ballpark organ stadium organist hammond wurlitzer nancy faust gladys goodding charge fanfare walk-up music baseball hockey wrigley field three blind mice ejected take me out to the ball game",
+  "words": 16870,
+  "sources": 228
+ },
+ {
+  "slug": "animatronic",
+  "name": "The Animatronic",
+  "no": 43,
+  "added": "2026-12-24",
+  "line": "The skin is the hard part.",
+  "topics": [
+   "Shows",
+   "Oddballs"
+  ],
+  "keys": "animatronic audio-animatronics disney lincoln tiki room chuck e cheese rock-afire explosion showbiz pizza automata uncanny valley five nights at freddys yeti expedition everest jaws jurassic park robot",
+  "words": 17557,
+  "sources": 327
  }
 ]

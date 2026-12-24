@@ -1,8 +1,8 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 41,
- "words": 1197917,
+ "count": 45,
+ "words": 1265220,
  "guides": [
   {
    "name": "The Ticket",
@@ -30,6 +30,21 @@
    "image": "https://deepdive.cold.fyi/img/penamnesty.webp"
   },
   {
+   "name": "The Announcer",
+   "url": "https://announcer.cold.fyi/",
+   "number": 40,
+   "about": "Somebody stood in a booth and said every number.",
+   "topics": [
+    "Sound",
+    "City",
+    "Oddballs"
+   ],
+   "words": 14990,
+   "sources": 318,
+   "added": "2026-12-24",
+   "image": "https://deepdive.cold.fyi/img/announcer.webp"
+  },
+  {
    "name": "The Merch",
    "url": "https://merch.cold.fyi/",
    "number": 19,
@@ -54,6 +69,49 @@
    "sources": 116,
    "added": "2026-12-10",
    "image": "https://deepdive.cold.fyi/img/split.webp"
+  },
+  {
+   "name": "The Organ",
+   "url": "https://organ.cold.fyi/",
+   "number": 42,
+   "about": "An organist once got thrown out for playing Three Blind Mice.",
+   "topics": [
+    "Music",
+    "Sound",
+    "Shows"
+   ],
+   "words": 16870,
+   "sources": 228,
+   "added": "2026-12-24",
+   "image": "https://deepdive.cold.fyi/img/organ.webp"
+  },
+  {
+   "name": "The Animatronic",
+   "url": "https://animatronic.cold.fyi/",
+   "number": 43,
+   "about": "The skin is the hard part.",
+   "topics": [
+    "Shows",
+    "Oddballs"
+   ],
+   "words": 17557,
+   "sources": 327,
+   "added": "2026-12-24",
+   "image": "https://deepdive.cold.fyi/img/animatronic.webp"
+  },
+  {
+   "name": "The Ghost Light",
+   "url": "https://ghostlight.cold.fyi/",
+   "number": 41,
+   "about": "Leave one on. Nobody agrees why.",
+   "topics": [
+    "Shows",
+    "Oddballs"
+   ],
+   "words": 17886,
+   "sources": 291,
+   "added": "2026-12-24",
+   "image": "https://deepdive.cold.fyi/img/ghostlight.webp"
   },
   {
    "name": "The Mirror Ball",
