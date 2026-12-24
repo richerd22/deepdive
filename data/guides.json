@@ -539,5 +539,20 @@
   "keys": "metronome click track bpm tempo allegro timecode smpte ltc midi clock sync button beatmatching in-ear monitors backing tracks maelzel",
   "words": 24671,
   "sources": 421
+ },
+ {
+  "slug": "ringtone",
+  "name": "The Ringtone",
+  "no": 39,
+  "added": "2026-12-24",
+  "line": "It cost more than the song and lasted 30 seconds.",
+  "topics": [
+   "Sound",
+   "Music",
+   "Oddballs"
+  ],
+  "keys": "ringtone nokia tune gran vals crazy frog jamba jamster marimba iphone ringback caller tune polyphonic rtttl telephone bell mosquito tone over the horizon",
+  "words": 23895,
+  "sources": 277
  }
 ]

@@ -1,8 +1,8 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 40,
- "words": 1174022,
+ "count": 41,
+ "words": 1197917,
  "guides": [
   {
    "name": "The Ticket",
@@ -208,6 +208,21 @@
    "sources": 393,
    "added": "2026-12-24",
    "image": "https://deepdive.cold.fyi/img/horn.webp"
+  },
+  {
+   "name": "The Ringtone",
+   "url": "https://ringtone.cold.fyi/",
+   "number": 39,
+   "about": "It cost more than the song and lasted 30 seconds.",
+   "topics": [
+    "Sound",
+    "Music",
+    "Oddballs"
+   ],
+   "words": 23895,
+   "sources": 277,
+   "added": "2026-12-24",
+   "image": "https://deepdive.cold.fyi/img/ringtone.webp"
   },
   {
    "name": "The Countdown",
