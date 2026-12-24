@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 45,
- "words": 1265220,
+ "words": 1265216,
  "guides": [
   {
    "name": "The Ticket",
@@ -39,8 +39,8 @@
     "City",
     "Oddballs"
    ],
-   "words": 14990,
-   "sources": 318,
+   "words": 14991,
+   "sources": 319,
    "added": "2026-12-24",
    "image": "https://deepdive.cold.fyi/img/announcer.webp"
   },
@@ -80,8 +80,8 @@
     "Sound",
     "Shows"
    ],
-   "words": 16870,
-   "sources": 228,
+   "words": 16842,
+   "sources": 230,
    "added": "2026-12-24",
    "image": "https://deepdive.cold.fyi/img/organ.webp"
   },
@@ -94,8 +94,8 @@
     "Shows",
     "Oddballs"
    ],
-   "words": 17557,
-   "sources": 327,
+   "words": 17565,
+   "sources": 328,
    "added": "2026-12-24",
    "image": "https://deepdive.cold.fyi/img/animatronic.webp"
   },
@@ -108,8 +108,8 @@
     "Shows",
     "Oddballs"
    ],
-   "words": 17886,
-   "sources": 291,
+   "words": 17901,
+   "sources": 297,
    "added": "2026-12-24",
    "image": "https://deepdive.cold.fyi/img/ghostlight.webp"
   },
