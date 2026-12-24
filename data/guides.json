@@ -509,5 +509,35 @@
   "keys": "disco ball mirror ball glitter ball nightclub studio 54 the loft pinspot louisville omega disco lighting satellite",
   "words": 21066,
   "sources": 325
+ },
+ {
+  "slug": "horn",
+  "name": "The Horn",
+  "no": 37,
+  "added": "2026-12-24",
+  "line": "It has one thing to say. The rest is who's blowing it.",
+  "topics": [
+   "Sound",
+   "Oddballs",
+   "Music"
+  ],
+  "keys": "air horn airhorn dj horn goal horn nhl train horn ship horn foghorn vuvuzela klaxon car horn honking dancehall hot 97 diaphone",
+  "words": 23822,
+  "sources": 393
+ },
+ {
+  "slug": "click",
+  "name": "The Click",
+  "no": 38,
+  "added": "2026-12-24",
+  "line": "People tap a little before the beat. Machines have opinions about that.",
+  "topics": [
+   "Music",
+   "Shows",
+   "Sound"
+  ],
+  "keys": "metronome click track bpm tempo allegro timecode smpte ltc midi clock sync button beatmatching in-ear monitors backing tracks maelzel",
+  "words": 24671,
+  "sources": 421
  }
 ]

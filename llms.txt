@@ -1,6 +1,6 @@
 # Deepdive
 
-> All 38 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
+> All 40 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
 
 Machine-readable list: https://deepdive.cold.fyi/guides.json
 
@@ -20,9 +20,11 @@ Machine-readable list: https://deepdive.cold.fyi/guides.json
 - [The Jingle](https://jingle.cold.fyi/): Why radio stations sing their own names. About 23,149 words.
 - [The Mic](https://mic.cold.fyi/): How microphones work, and a lot about karaoke. About 23,228 words.
 - [The Alarm](https://alarm.cold.fyi/): How cities raise the alarm, from night watchmen to your phone. About 23,394 words.
+- [The Horn](https://horn.cold.fyi/): It has one thing to say. The rest is who's blowing it. About 23,822 words.
 - [The Countdown](https://countdown.cold.fyi/): Ten, nine, eight, and who thought of that. About 23,934 words.
 - [The Chime](https://chime.cold.fyi/): Sound logos, startup chords and train jingles. About 24,006 words.
 - [The Rider](https://rider.cold.fyi/): What's really in an artist rider, brown M&Ms included. About 24,316 words.
+- [The Click](https://click.cold.fyi/): People tap a little before the beat. Machines have opinions about that. About 24,671 words.
 - [The Laugh](https://laugh.cold.fyi/): Who is laughing on that sitcom, and were they there? About 24,813 words.
 - [The Screen](https://screen.cold.fyi/): LED walls, projection and VJs, back to the liquid light show. About 25,744 words.
 - [Banned in Boston](https://banned.cold.fyi/): The brothel law isn't one. The goldfish law is. About 26,067 words.

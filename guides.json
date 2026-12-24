@@ -1,8 +1,8 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 38,
- "words": 1125529,
+ "count": 40,
+ "words": 1174022,
  "guides": [
   {
    "name": "The Ticket",
@@ -195,6 +195,21 @@
    "image": "https://deepdive.cold.fyi/img/alarm.webp"
   },
   {
+   "name": "The Horn",
+   "url": "https://horn.cold.fyi/",
+   "number": 37,
+   "about": "It has one thing to say. The rest is who's blowing it.",
+   "topics": [
+    "Sound",
+    "Oddballs",
+    "Music"
+   ],
+   "words": 23822,
+   "sources": 393,
+   "added": "2026-12-24",
+   "image": "https://deepdive.cold.fyi/img/horn.webp"
+  },
+  {
    "name": "The Countdown",
    "url": "https://countdown.cold.fyi/",
    "number": 33,
@@ -235,6 +250,21 @@
    "sources": 213,
    "added": "2026-12-16",
    "image": "https://deepdive.cold.fyi/img/rider.webp"
+  },
+  {
+   "name": "The Click",
+   "url": "https://click.cold.fyi/",
+   "number": 38,
+   "about": "People tap a little before the beat. Machines have opinions about that.",
+   "topics": [
+    "Music",
+    "Shows",
+    "Sound"
+   ],
+   "words": 24671,
+   "sources": 421,
+   "added": "2026-12-24",
+   "image": "https://deepdive.cold.fyi/img/click.webp"
   },
   {
    "name": "The Laugh",
