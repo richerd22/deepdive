@@ -7,8 +7,8 @@ Machine-readable list: https://deepdive.cold.fyi/guides.json
 ## Guides
 
 - [The Ticket](https://tickets.cold.fyi/): How a concert ticket gets to a fan, and who takes a cut on the way. About 4,861 words.
-- [The Multiplex](https://multiplex.cold.fyi/): The popcorn pays for the projector. About 9,828 words.
 - [Office of Pen Amnesty](https://penamnesty.cold.fyi/): Drug rep pens, pill clocks and why they vanished. About 10,918 words.
+- [The Multiplex](https://multiplex.cold.fyi/): The popcorn pays for the projector. About 14,807 words.
 - [The Announcer](https://announcer.cold.fyi/): Somebody stood in a booth and said every number. About 14,991 words.
 - [The Merch](https://merch.cold.fyi/): The band T-shirt economy. About 15,161 words.
 - [The Split](https://split.cold.fyi/): How a song gets paid. About 15,372 words.

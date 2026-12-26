@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 46,
- "words": 1275044,
+ "words": 1280023,
  "guides": [
   {
    "name": "The Ticket",
@@ -18,20 +18,6 @@
    "image": "https://deepdive.cold.fyi/img/tickets.webp"
   },
   {
-   "name": "The Multiplex",
-   "url": "https://multiplex.cold.fyi/",
-   "number": 44,
-   "about": "The popcorn pays for the projector.",
-   "topics": [
-    "Shows",
-    "Oddballs"
-   ],
-   "words": 9828,
-   "sources": 192,
-   "added": "2026-12-26",
-   "image": "https://deepdive.cold.fyi/img/multiplex.webp"
-  },
-  {
    "name": "Office of Pen Amnesty",
    "url": "https://penamnesty.cold.fyi/",
    "number": 1,
@@ -42,6 +28,20 @@
    "words": 10918,
    "added": "2026-10-11",
    "image": "https://deepdive.cold.fyi/img/penamnesty.webp"
+  },
+  {
+   "name": "The Multiplex",
+   "url": "https://multiplex.cold.fyi/",
+   "number": 44,
+   "about": "The popcorn pays for the projector.",
+   "topics": [
+    "Shows",
+    "Oddballs"
+   ],
+   "words": 14807,
+   "sources": 288,
+   "added": "2026-12-26",
+   "image": "https://deepdive.cold.fyi/img/multiplex.webp"
   },
   {
    "name": "The Announcer",
