@@ -14,7 +14,7 @@ Machine-readable list: https://deepdive.cold.fyi/guides.json
 - [The Organ](https://organ.cold.fyi/): An organist once got thrown out for playing Three Blind Mice. About 16,842 words.
 - [The Animatronic](https://animatronic.cold.fyi/): The skin is the hard part. About 17,565 words.
 - [The Ghost Light](https://ghostlight.cold.fyi/): Leave one on. Nobody agrees why. About 17,901 words.
-- [The Multiplex](https://multiplex.cold.fyi/): The popcorn pays for the projector. About 18,328 words.
+- [The Multiplex](https://multiplex.cold.fyi/): The popcorn pays for the projector. About 19,229 words.
 - [The Mirror Ball](https://mirrorball.cold.fyi/): Every spot on the wall is a tiny picture of the lamp. About 21,066 words.
 - [The Hold](https://hold.cold.fyi/): Hold music: the patent, Muzak and the song you can't escape. About 21,142 words.
 - [The Library](https://library.cold.fyi/): The anonymous records behind TV themes and hip-hop samples. About 21,524 words.

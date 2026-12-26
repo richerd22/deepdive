@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 46,
- "words": 1283544,
+ "words": 1284445,
  "guides": [
   {
    "name": "The Ticket",
@@ -122,8 +122,8 @@
     "Shows",
     "Oddballs"
    ],
-   "words": 18328,
-   "sources": 342,
+   "words": 19229,
+   "sources": 347,
    "added": "2026-12-26",
    "image": "https://deepdive.cold.fyi/img/multiplex.webp"
   },
