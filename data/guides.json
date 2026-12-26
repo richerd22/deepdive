@@ -612,5 +612,19 @@
   "keys": "animatronic audio-animatronics disney lincoln tiki room chuck e cheese rock-afire explosion showbiz pizza automata uncanny valley five nights at freddys yeti expedition everest jaws jurassic park robot",
   "words": 17565,
   "sources": 328
+ },
+ {
+  "slug": "multiplex",
+  "name": "The Multiplex",
+  "no": 44,
+  "added": "2026-12-26",
+  "line": "The popcorn pays for the projector.",
+  "topics": [
+   "Shows",
+   "Oddballs"
+  ],
+  "keys": "movie movies film cinema theater screenplay script writers guild credits set gaffer martini novelization comic adaptation 35mm 70mm imax vistavision projector platter cue mark dcp kdm amc a-list moviepass popcorn bucket odyssey foley wilhelm",
+  "words": 9828,
+  "sources": 192
  }
 ]
