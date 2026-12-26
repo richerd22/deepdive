@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 46,
- "words": 1284445,
+ "words": 1284790,
  "guides": [
   {
    "name": "The Ticket",
@@ -122,8 +122,8 @@
     "Shows",
     "Oddballs"
    ],
-   "words": 19229,
-   "sources": 347,
+   "words": 19573,
+   "sources": 349,
    "added": "2026-12-26",
    "image": "https://deepdive.cold.fyi/img/multiplex.webp"
   },
@@ -486,7 +486,7 @@
     "Music",
     "Radio and TV"
    ],
-   "words": 33917,
+   "words": 33918,
    "sources": 330,
    "added": "2026-11-15",
    "image": "https://deepdive.cold.fyi/img/radiowheel.webp"

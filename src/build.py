@@ -1,5 +1,6 @@
 """Build deepdive.cold.fyi: every cold.fyi deep dive in one pool, shallow to deep.
     python3 src/refresh.py /path/to/clones   # word counts and thumbnails
+    python3 src/passages.py /path/to/clones  # search inside every guide
     python3 src/build.py                     # pages, JSON, llms.txt, sitemap"""
 import html, json, os, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, R + "/src")
@@ -10,6 +11,7 @@ U = "https://deepdive.cold.fyi"
 G = sorted(json.load(open(R + "/data/guides.json", encoding="utf-8")), key=lambda g: (g["words"], g["slug"]))
 W = sum(g["words"] for g in G); TOP = max(g["words"] for g in G)
 ft = lambda g: max(1, round(g["words"] / 1000))
+DOORS = json.load(open(R + "/noticed.json", encoding="utf-8"))
 TOPICS = ["Music", "Shows", "Sound", "City", "Radio and TV", "Oddballs"]
 assert all(set(g["topics"]) <= set(TOPICS) for g in G)
 def write(p, s):
@@ -40,14 +42,15 @@ WAVE = '<svg class="surf" viewBox="0 0 1200 26" preserveAspectRatio="none" aria-
 H1 = '<h1 aria-label="Deepdive"><span class="up" aria-hidden="true">DEEPDIVE</span><span class="dn" aria-hidden="true">DEEPDIVE</span></h1>'
 chips = '<button type="button" data-t="" aria-pressed="true">All</button>' + "".join(f'<button type="button" data-t="{E(t)}" aria-pressed="false">{E(t)}</button>' for t in TOPICS)
 body = (f'{AIR}<div class="water" id="water">{WAVE}<div class="lite"></div>{H1}<main><div class="in ctl"><p class="sum">{len(G)} guides. {W:,} words.<br>One foot down for every 1,000.</p>'
-        f'<div id="ctl" hidden><div class="row"><input id="q" type="search" placeholder="Lasers, tickets, hold music..." aria-label="Search the guides" autocomplete="off"><button type="button" class="go" id="go">Cannonball</button></div><div class="chips" role="group" aria-label="Topic">{chips}</div></div></div>'
+        f'<div id="ctl" hidden><div class="row"><input id="q" type="search" placeholder="Describe it badly" aria-label="Search the guides" autocomplete="off"><button type="button" class="go" id="go">Cannonball</button></div><div class="chips" role="group" aria-label="Topic">{chips}</div></div></div>'
+        f'<p class="in bub" id="bub"><a href="{E(DOORS[0][1])}">{E(DOORS[0][0])}</a><button type="button" id="more" hidden>Another</button></p><ol class="in deep" id="deep" hidden></ol>'
         f'<ul class="in pool" id="pool">\n{cards}</ul><p class="none" id="none" role="status" hidden>Nothing down there. Try another word.</p></main>{FISH}'
         f'<footer class="drain"><div class="in"><p class="big">You touched the bottom.</p><button type="button" class="air-btn" id="up">Come up for air</button>{FOOT}</div></footer></div>'
         '<button type="button" class="gauge" id="gauge" tabindex="-1" aria-label="Back to the surface"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#0a7a9e"/><path d="M16 24V9M9 15l7-7 7 7" stroke="#fff" stroke-width="3.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="gt"></span></button>')
 write("index.html", page("Deepdive: every cold.fyi deep dive in one pool", DESC, body, ld=LD))
 write("404.html", page("Belly flop - Deepdive", "Page not found.", f'{AIR}<div class="water" style="min-height:60vh">{WAVE}<h1 aria-label="404"><span class="up" aria-hidden="true">404</span><span class="dn" aria-hidden="true">404</span></h1><main class="in ctl" style="text-align:center"><p class="sum">Belly flop. There is no page here.</p><p><a href="/">Back to the pool</a></p></main><footer class="drain" style="margin-top:6rem"><div class="in">{FOOT}</div></footer></div>', "/404.html", js=False))
 write("guides.json", json.dumps({"name": "Deepdive", "url": U + "/", "count": len(G), "words": W, "guides": [{"name": g["name"], "url": f"https://{g['slug']}.cold.fyi/", "number": g["no"], "about": g["line"], "topics": g["topics"], "words": g["words"], **({"sources": g["sources"]} if "sources" in g else {}), "added": g["added"], "image": f"{U}/img/{g['slug']}.webp"} for g in G]}, ensure_ascii=False, indent=1) + "\n")
-write("llms.txt", f"# Deepdive\n\n> {DESC}\n\nMachine-readable list: {U}/guides.json\n\n## Guides\n\n" + "".join(f"- [{g['name']}](https://{g['slug']}.cold.fyi/): {g['line']} About {g['words']:,} words.\n" for g in G))
+write("llms.txt", f"# Deepdive\n\n> {DESC}\n\nMachine-readable list: {U}/guides.json\nEvery passage in every guide, with links: {U}/passages.json (full text in each guide's /finds.json)\n\n## Guides\n\n" + "".join(f"- [{g['name']}](https://{g['slug']}.cold.fyi/): {g['line']} About {g['words']:,} words.\n" for g in G))
 write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{U}/</loc><lastmod>{max(g["added"] for g in G)}</lastmod></url><url><loc>{U}/about/</loc></url></urlset>\n')
 write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {U}/sitemap.xml\n"); write("CNAME", "deepdive.cold.fyi\n"); write(".nojekyll", ""); write("favicon.svg", FAV)
 print("built", len(G), "guides", f"{W:,} words")

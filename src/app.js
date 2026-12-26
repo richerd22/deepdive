@@ -4,11 +4,46 @@
   var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches, topic = "", busy = false, last = null, raf = 0, ac = null;
   $("ctl").hidden = false;
 
+  /* search inside every guide. The index is big, so it loads on the first keystroke or focus. */
+  var cards = li.length, deep = $("deep"), bub = $("bub"), D = null, W8 = null, STOP = {};
+  "a an the of in on at to is it its was were are be do does did and or that this there thing things what why how when who where which my i you they he she so with for from some something one have has had like about because can".split(" ").forEach(function (w) { STOP[w] = 1; });
+  function norm(s) { return s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+  function stem(w) { return w.replace(/'s$/, "").replace(/(ing|ed|es|s)$/, function (m) { return w.length - m.length > 2 ? "" : m; }); }
+  function words(s) { return norm(s).replace(/[^a-z0-9']+/g, " ").trim().split(" ").filter(Boolean).map(function (w) { return STOP[w] ? "" : stem(w); }).filter(Boolean); }
+  function load() {
+    if (!W8) W8 = fetch("/passages.json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+      D = d; d.rows.forEach(function (r) { r.h = " " + words(r[2] + " " + d.guides[r[0]][1]).join(" ") + " "; r.a = " " + words(r[3]).join(" ") + " "; r.t = " " + words(r[4] + " " + r[5]).join(" ") + " "; }); return d;
+    }).catch(function (e) { W8 = null; throw e; });
+    return W8;
+  }
+  function has(s, w) { return s.indexOf(w.length > 3 ? " " + w : " " + w + " ") > -1; }
+  function look(t) {
+    var ws = words(t); if (!ws.length) return [];
+    var df = ws.map(function (w) { return 1 + D.rows.filter(function (r) { return has(r.h, w) || has(r.a, w) || has(r.t, w); }).length; });
+    var l = D.rows.map(function (r) { var s = 0, g = 0; ws.forEach(function (w, i) { var v = (has(r.h, w) ? 9 : 0) + (has(r.a, w) ? 8 : 0) + (has(r.t, w) ? 3 : 0); if (v) { g++; s += v * Math.log(1 + D.rows.length / df[i]); } }); return {r: r, s: s * Math.pow(g / ws.length, 2)}; })
+      .filter(function (x) { return x.s > 0; }).sort(function (x, y) { return y.s - x.s; }), per = {};
+    return l.filter(function (x, i) { per[x.r[0]] = (per[x.r[0]] || 0) + 1; return per[x.r[0]] <= 3 && (i < 2 || x.s > l[0].s * .35); }).slice(0, 8);
+  }
+  window.deepFind = function (t) { return load().then(function () { return look(t).map(function (x) { return D.guides[x.r[0]][0] + x.r[1]; }); }); };
+  function inside() {
+    var t = q.value.trim(); bub.hidden = !!t; if (t.length < 2) { deep.hidden = true; return; }
+    load().then(function () {
+      if (q.value.trim() !== t) return; var l = look(t); deep.textContent = "";
+      l.forEach(function (x) { var e = document.createElement("li"), a = document.createElement("a"), i = document.createElement("i"), b = document.createElement("b"), s = document.createElement("span"), g = D.guides[x.r[0]]; a.href = "https://" + g[0] + ".cold.fyi" + x.r[1]; i.textContent = g[1]; b.textContent = x.r[2]; s.textContent = x.r[4]; a.appendChild(i); a.appendChild(b); a.appendChild(s); e.appendChild(a); deep.appendChild(e); });
+      deep.hidden = !l.length; none.hidden = !!l.length || cards > 0; depth();
+    }).catch(function () { none.hidden = cards > 0; });
+  }
+  q.addEventListener("focus", function () { load().catch(function () {}); });
+  fetch("/noticed.json").then(function (r) { return r.json(); }).then(function (l) {
+    var a = bub.querySelector("a"), m = $("more"); function next() { var d = l[Math.floor(Math.random() * l.length)]; a.textContent = d[0]; a.href = d[1]; }
+    next(); m.hidden = false; m.addEventListener("click", next);
+  }).catch(function () {});
+
   /* find */
   function filter() {
     var w = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean), n = 0;
     li.forEach(function (e) { var s = e.getAttribute("data-s"), ok = (!topic || e.getAttribute("data-t").split("|").indexOf(topic) > -1) && w.every(function (x) { return s.indexOf(x) > -1; }); e.hidden = !ok; if (ok) n++; });
-    pool.classList.toggle("f", n < li.length); none.hidden = n > 0; depth();
+    pool.classList.toggle("f", n < li.length); cards = n; none.hidden = n > 0 || !!q.value.trim(); depth(); inside();
   }
   q.addEventListener("input", filter);
   chips.forEach(function (b) { b.addEventListener("click", function () { topic = b.getAttribute("data-t"); chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); filter(); }); });
@@ -57,5 +92,5 @@
       dv.style.opacity = 0; splash(); drops(a.left + a.width / 2 + dx / k - $("water").getBoundingClientRect().left); setTimeout(function () { sink(pick); }, 420); setTimeout(function () { dv.style.opacity = 1; }, 3200);
     };
   });
-  q.value = ""; depth();
+  q.value = /^#q-/.test(location.hash) ? decodeURIComponent(location.hash.slice(3)) : ""; if (q.value) filter(); depth();
 })();

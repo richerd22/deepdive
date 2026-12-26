@@ -3,6 +3,7 @@
 > All 46 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
 
 Machine-readable list: https://deepdive.cold.fyi/guides.json
+Every passage in every guide, with links: https://deepdive.cold.fyi/passages.json (full text in each guide's /finds.json)
 
 ## Guides
 
@@ -14,7 +15,7 @@ Machine-readable list: https://deepdive.cold.fyi/guides.json
 - [The Organ](https://organ.cold.fyi/): An organist once got thrown out for playing Three Blind Mice. About 16,842 words.
 - [The Animatronic](https://animatronic.cold.fyi/): The skin is the hard part. About 17,565 words.
 - [The Ghost Light](https://ghostlight.cold.fyi/): Leave one on. Nobody agrees why. About 17,901 words.
-- [The Multiplex](https://multiplex.cold.fyi/): The popcorn pays for the projector. About 19,229 words.
+- [The Multiplex](https://multiplex.cold.fyi/): The popcorn pays for the projector. About 19,573 words.
 - [The Mirror Ball](https://mirrorball.cold.fyi/): Every spot on the wall is a tiny picture of the lamp. About 21,066 words.
 - [The Hold](https://hold.cold.fyi/): Hold music: the patent, Muzak and the song you can't escape. About 21,142 words.
 - [The Library](https://library.cold.fyi/): The anonymous records behind TV themes and hip-hop samples. About 21,524 words.
@@ -40,7 +41,7 @@ Machine-readable list: https://deepdive.cold.fyi/guides.json
 - [The Tape](https://tape.cold.fyi/): Cassettes, mixtapes, 8-tracks and VHS. About 30,294 words.
 - [The Stack](https://stack.cold.fyi/): Sound systems, Kingston to London, and why bass goes through walls. About 32,895 words.
 - [Last Call](https://lastcall.cold.fyi/): How nightlife works, from closing time to getting home. About 33,124 words.
-- [The Radio Wheel](https://radiowheel.cold.fyi/): Every GTA radio station, song, host and talk show. About 33,917 words.
+- [The Radio Wheel](https://radiowheel.cold.fyi/): Every GTA radio station, song, host and talk show. About 33,918 words.
 - [The Wristband](https://wristband.cold.fyi/): How music festivals work, from Newport to Tomorrowland. About 34,404 words.
 - [The Flip](https://flip.cold.fyi/): How sampling works: the breaks, the machines and the lawsuits. About 35,873 words.
 - [The Exit](https://exit.cold.fyi/): A love letter to the American highway exit. About 37,946 words.
