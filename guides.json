@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 46,
- "words": 1284790,
+ "words": 1287610,
  "guides": [
   {
    "name": "The Ticket",
@@ -114,20 +114,6 @@
    "image": "https://deepdive.cold.fyi/img/ghostlight.webp"
   },
   {
-   "name": "The Multiplex",
-   "url": "https://multiplex.cold.fyi/",
-   "number": 44,
-   "about": "The popcorn pays for the projector.",
-   "topics": [
-    "Shows",
-    "Oddballs"
-   ],
-   "words": 19573,
-   "sources": 349,
-   "added": "2026-12-26",
-   "image": "https://deepdive.cold.fyi/img/multiplex.webp"
-  },
-  {
    "name": "The Mirror Ball",
    "url": "https://mirrorball.cold.fyi/",
    "number": 36,
@@ -223,6 +209,20 @@
    "sources": 319,
    "added": "2026-12-23",
    "image": "https://deepdive.cold.fyi/img/truck.webp"
+  },
+  {
+   "name": "The Multiplex",
+   "url": "https://multiplex.cold.fyi/",
+   "number": 44,
+   "about": "The popcorn pays for the projector.",
+   "topics": [
+    "Shows",
+    "Oddballs"
+   ],
+   "words": 22393,
+   "sources": 384,
+   "added": "2026-12-26",
+   "image": "https://deepdive.cold.fyi/img/multiplex.webp"
   },
   {
    "name": "The Jingle",

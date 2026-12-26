@@ -15,7 +15,6 @@ Every passage in every guide, with links: https://deepdive.cold.fyi/passages.jso
 - [The Organ](https://organ.cold.fyi/): An organist once got thrown out for playing Three Blind Mice. About 16,842 words.
 - [The Animatronic](https://animatronic.cold.fyi/): The skin is the hard part. About 17,565 words.
 - [The Ghost Light](https://ghostlight.cold.fyi/): Leave one on. Nobody agrees why. About 17,901 words.
-- [The Multiplex](https://multiplex.cold.fyi/): The popcorn pays for the projector. About 19,573 words.
 - [The Mirror Ball](https://mirrorball.cold.fyi/): Every spot on the wall is a tiny picture of the lamp. About 21,066 words.
 - [The Hold](https://hold.cold.fyi/): Hold music: the patent, Muzak and the song you can't escape. About 21,142 words.
 - [The Library](https://library.cold.fyi/): The anonymous records behind TV themes and hip-hop samples. About 21,524 words.
@@ -23,6 +22,7 @@ Every passage in every guide, with links: https://deepdive.cold.fyi/passages.jso
 - [The Test Card](https://testcard.cold.fyi/): What TV showed when nothing was on. About 21,911 words.
 - [The Run](https://run.cold.fyi/): How touring works: the van, the deals, settlement night. About 21,959 words.
 - [The Truck](https://truck.cold.fyi/): Ice cream truck music, and why it goes quiet at the curb. About 22,189 words.
+- [The Multiplex](https://multiplex.cold.fyi/): The popcorn pays for the projector. About 22,393 words.
 - [The Jingle](https://jingle.cold.fyi/): Why radio stations sing their own names. About 23,149 words.
 - [The Mic](https://mic.cold.fyi/): How microphones work, and a lot about karaoke. About 23,228 words.
 - [The Alarm](https://alarm.cold.fyi/): How cities raise the alarm, from night watchmen to your phone. About 23,394 words.
