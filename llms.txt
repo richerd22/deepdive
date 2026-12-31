@@ -1,17 +1,19 @@
 # Deepdive
 
-> All 50 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
+> All 52 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
 
 Machine-readable list: https://deepdive.cold.fyi/guides.json
 Every passage in every guide, with links: https://deepdive.cold.fyi/passages.json (full text in each guide's /finds.json)
 
 ## Guides
 
-- [The Encore](https://encore.cold.fyi/): They said goodnight and the lights are still down: opera crowds, paid clappers, a 74-year ban, Elvis's getaway car and the line on the setlist. About 4,612 words.
+- [The Slot](https://slot.cold.fyi/): Bet 20, win 8, hear a fanfare: Charles Fey's bell, why there's fruit, the chip that decides, the key of C and what the machine keeps. About 3,061 words.
+- [The Player Piano](https://playerpiano.cold.fyi/): A sheet of punched paper that could play Gershwin: the Pianola craze, the Supreme Court case that got songwriters paid, and the roll inside your music software. About 3,451 words.
 - [The Ticket](https://tickets.cold.fyi/): How a concert ticket gets to a fan, and who takes a cut on the way. About 4,861 words.
+- [The Encore](https://encore.cold.fyi/): They said goodnight and the lights are still down: opera crowds, paid clappers, a 74-year ban, Elvis's getaway car and the line on the setlist. About 5,287 words.
 - [The Photo Booth](https://photobooth.cold.fyi/): A darkroom the size of a wardrobe: how a strip develops with no film, why it is four poses, and who keeps the last few hundred real ones alive. About 5,713 words.
 - [The Claw](https://claw.cold.fyi/): A toy steam shovel, a box of nickels, an FBI raid and a circuit board that decides how hard to squeeze: how claw machines work and who sets the odds. About 5,909 words.
-- [The Jukebox](https://jukebox.cold.fyi/): The bar never owned it. About 7,667 words.
+- [The Jukebox](https://jukebox.cold.fyi/): The bar never owned it. About 7,742 words.
 - [Office of Pen Amnesty](https://penamnesty.cold.fyi/): Drug rep pens, pill clocks and why they vanished. About 10,918 words.
 - [The Announcer](https://announcer.cold.fyi/): Somebody stood in a booth and said every number. About 14,991 words.
 - [The Merch](https://merch.cold.fyi/): The band T-shirt economy. About 15,161 words.

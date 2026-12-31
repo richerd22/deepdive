@@ -1,22 +1,36 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 50,
- "words": 1311511,
+ "count": 52,
+ "words": 1318773,
  "guides": [
   {
-   "name": "The Encore",
-   "url": "https://encore.cold.fyi/",
-   "number": 48,
-   "about": "They said goodnight and the lights are still down: opera crowds, paid clappers, a 74-year ban, Elvis's getaway car and the line on the setlist.",
+   "name": "The Slot",
+   "url": "https://slot.cold.fyi/",
+   "number": 50,
+   "about": "Bet 20, win 8, hear a fanfare: Charles Fey's bell, why there's fruit, the chip that decides, the key of C and what the machine keeps.",
    "topics": [
-    "Shows",
-    "Music"
+    "Oddballs",
+    "Sound"
    ],
-   "words": 4612,
-   "sources": 57,
+   "words": 3061,
+   "sources": 33,
    "added": "2026-12-31",
-   "image": "https://deepdive.cold.fyi/img/encore.webp"
+   "image": "https://deepdive.cold.fyi/img/slot.webp"
+  },
+  {
+   "name": "The Player Piano",
+   "url": "https://playerpiano.cold.fyi/",
+   "number": 49,
+   "about": "A sheet of punched paper that could play Gershwin: the Pianola craze, the Supreme Court case that got songwriters paid, and the roll inside your music software.",
+   "topics": [
+    "Music",
+    "Sound"
+   ],
+   "words": 3451,
+   "sources": 45,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/playerpiano.webp"
   },
   {
    "name": "The Ticket",
@@ -30,6 +44,20 @@
    "words": 4861,
    "added": "2026-10-19",
    "image": "https://deepdive.cold.fyi/img/tickets.webp"
+  },
+  {
+   "name": "The Encore",
+   "url": "https://encore.cold.fyi/",
+   "number": 48,
+   "about": "They said goodnight and the lights are still down: opera crowds, paid clappers, a 74-year ban, Elvis's getaway car and the line on the setlist.",
+   "topics": [
+    "Shows",
+    "Music"
+   ],
+   "words": 5287,
+   "sources": 70,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/encore.webp"
   },
   {
    "name": "The Photo Booth",
@@ -68,8 +96,8 @@
     "Music",
     "Oddballs"
    ],
-   "words": 7667,
-   "sources": 148,
+   "words": 7742,
+   "sources": 150,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/jukebox.webp"
   },

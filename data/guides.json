@@ -638,8 +638,8 @@
    "Oddballs"
   ],
   "keys": "jukebox juke box wurlitzer 1015 bubbler seeburg rock-ola ami rowe nickel phonograph louis glass operator route wallbox title strip tormat select-o-matic 45 rpm 78 billboard chart race records mob mcclellan lansky royalties ascap bmi jukebox license office copyright exemption panoram soundies scopitone multiphone silent record touchtunes fast pass digital jukebox sega bal-ami happy days",
-  "words": 7667,
-  "sources": 148
+  "words": 7742,
+  "sources": 150
  },
  {
   "slug": "photobooth",
@@ -680,7 +680,35 @@
    "Music"
   ],
   "keys": "encore concert band comes back claque paid applause curtain call elvis has left the building curfew clapping ovation setlist",
-  "words": 4612,
-  "sources": 57
+  "words": 5287,
+  "sources": 70
+ },
+ {
+  "slug": "playerpiano",
+  "name": "The Player Piano",
+  "no": 49,
+  "added": "2026-12-31",
+  "line": "A sheet of punched paper that could play Gershwin: the Pianola craze, the Supreme Court case that got songwriters paid, and the roll inside your music software.",
+  "topics": [
+   "Music",
+   "Sound"
+  ],
+  "keys": "player piano pianola piano roll welte duo-art ampico nickelodeon nancarrow midi disklavier white-smith apollo qrs mechanical royalty",
+  "words": 3451,
+  "sources": 45
+ },
+ {
+  "slug": "slot",
+  "name": "The Slot",
+  "no": 50,
+  "added": "2026-12-31",
+  "line": "Bet 20, win 8, hear a fanfare: Charles Fey's bell, why there's fruit, the chip that decides, the key of C and what the machine keeps.",
+  "topics": [
+   "Oddballs",
+   "Sound"
+  ],
+  "keys": "slot machine liberty bell fruit machine bar symbol virtual reel near miss losses disguised as wins key of c casino hold payback jackpot helpline",
+  "words": 3061,
+  "sources": 33
  }
 ]
