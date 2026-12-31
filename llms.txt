@@ -9,13 +9,13 @@ Every passage in every guide, with links: https://deepdive.cold.fyi/passages.jso
 
 - [The Ticket](https://tickets.cold.fyi/): How a concert ticket gets to a fan, and who takes a cut on the way. About 4,861 words.
 - [The Encore](https://encore.cold.fyi/): They said goodnight and the lights are still down: opera crowds, paid clappers, a 74-year ban, Elvis's getaway car and the line on the setlist. About 7,276 words.
-- [The Trailer](https://trailer.cold.fyi/): The first one was for a Broadway musical. The voice, the braam, the sad cover song, the green card, the wait, and the scene that isn't in the movie. About 7,344 words.
 - [The Photo Booth](https://photobooth.cold.fyi/): A darkroom the size of a wardrobe: how a strip develops with no film, why it is four poses, and who keeps the last few hundred real ones alive. About 7,947 words.
 - [The Claw](https://claw.cold.fyi/): A toy steam shovel, a box of nickels, an FBI raid and a circuit board that decides how hard to squeeze: how claw machines work and who sets the odds. About 7,974 words.
 - [The Slot](https://slot.cold.fyi/): Bet 20, win 8, hear a fanfare: Charles Fey's bell, the chip that decides, recorded coins, pachinko, pokies, and what the machine keeps. About 7,985 words.
 - [The Player Piano](https://playerpiano.cold.fyi/): A sheet of punched paper that could play Gershwin: the Pianola craze, the court case that got songwriters paid, Hedy Lamarr's torpedo, and what the free one on the curb is worth. About 8,209 words.
 - [The Jukebox](https://jukebox.cold.fyi/): The bar never owned it. About 8,687 words.
 - [Office of Pen Amnesty](https://penamnesty.cold.fyi/): Drug rep pens, pill clocks and why they vanished. About 10,918 words.
+- [The Trailer](https://trailer.cold.fyi/): The first one was for a Broadway musical. The voice, the braam, the sad cover song, the green card, the wait, and the scene that isn't in the movie. About 11,390 words.
 - [The Announcer](https://announcer.cold.fyi/): Somebody stood in a booth and said every number. About 14,991 words.
 - [The Merch](https://merch.cold.fyi/): The band T-shirt economy. About 15,161 words.
 - [The Split](https://split.cold.fyi/): How a song gets paid. About 15,372 words.

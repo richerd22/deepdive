@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 53,
- "words": 1343032,
+ "words": 1347078,
  "guides": [
   {
    "name": "The Ticket",
@@ -30,20 +30,6 @@
    "sources": 95,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/encore.webp"
-  },
-  {
-   "name": "The Trailer",
-   "url": "https://trailer.cold.fyi/",
-   "number": 51,
-   "about": "The first one was for a Broadway musical. The voice, the braam, the sad cover song, the green card, the wait, and the scene that isn't in the movie.",
-   "topics": [
-    "Shows",
-    "Oddballs"
-   ],
-   "words": 7344,
-   "sources": 84,
-   "added": "2026-12-31",
-   "image": "https://deepdive.cold.fyi/img/trailer.webp"
   },
   {
    "name": "The Photo Booth",
@@ -126,6 +112,20 @@
    "words": 10918,
    "added": "2026-10-11",
    "image": "https://deepdive.cold.fyi/img/penamnesty.webp"
+  },
+  {
+   "name": "The Trailer",
+   "url": "https://trailer.cold.fyi/",
+   "number": 51,
+   "about": "The first one was for a Broadway musical. The voice, the braam, the sad cover song, the green card, the wait, and the scene that isn't in the movie.",
+   "topics": [
+    "Shows",
+    "Oddballs"
+   ],
+   "words": 11390,
+   "sources": 109,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/trailer.webp"
   },
   {
    "name": "The Announcer",
