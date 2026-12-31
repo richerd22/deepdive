@@ -688,27 +688,27 @@
   "name": "The Player Piano",
   "no": 49,
   "added": "2026-12-31",
-  "line": "A sheet of punched paper that could play Gershwin: the Pianola craze, the Supreme Court case that got songwriters paid, and the roll inside your music software.",
+  "line": "A sheet of punched paper that could play Gershwin: the Pianola craze, the court case that got songwriters paid, Hedy Lamarr's torpedo, and what the free one on the curb is worth.",
   "topics": [
    "Music",
    "Sound"
   ],
-  "keys": "player piano pianola piano roll welte duo-art ampico nickelodeon nancarrow midi disklavier white-smith apollo qrs mechanical royalty",
-  "words": 3451,
-  "sources": 45
+  "keys": "player piano pianola piano roll welte duo-art ampico nickelodeon nancarrow midi disklavier white-smith apollo qrs mechanical royalty gershwin duke ellington hedy lamarr antheil torpedo sousa orchestrion violin value restoration cost",
+  "words": 6967,
+  "sources": 98
  },
  {
   "slug": "slot",
   "name": "The Slot",
   "no": 50,
   "added": "2026-12-31",
-  "line": "Bet 20, win 8, hear a fanfare: Charles Fey's bell, why there's fruit, the chip that decides, the key of C and what the machine keeps.",
+  "line": "Bet 20, win 8, hear a fanfare: Charles Fey's bell, the chip that decides, recorded coins, pachinko, pokies, and what the machine keeps.",
   "topics": [
    "Oddballs",
    "Sound"
   ],
-  "keys": "slot machine liberty bell fruit machine bar symbol virtual reel near miss losses disguised as wins key of c casino hold payback jackpot helpline",
-  "words": 3061,
-  "sources": 33
+  "keys": "slot machine liberty bell fruit machine bar symbol virtual reel near miss losses disguised as wins key of c casino hold payback jackpot helpline pachinko pokies megabucks wheel of fortune buffalo coins ticket casino design clocks johnson act own malfunction",
+  "words": 6605,
+  "sources": 81
  }
 ]

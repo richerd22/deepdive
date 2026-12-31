@@ -2,36 +2,8 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 52,
- "words": 1318773,
+ "words": 1325833,
  "guides": [
-  {
-   "name": "The Slot",
-   "url": "https://slot.cold.fyi/",
-   "number": 50,
-   "about": "Bet 20, win 8, hear a fanfare: Charles Fey's bell, why there's fruit, the chip that decides, the key of C and what the machine keeps.",
-   "topics": [
-    "Oddballs",
-    "Sound"
-   ],
-   "words": 3061,
-   "sources": 33,
-   "added": "2026-12-31",
-   "image": "https://deepdive.cold.fyi/img/slot.webp"
-  },
-  {
-   "name": "The Player Piano",
-   "url": "https://playerpiano.cold.fyi/",
-   "number": 49,
-   "about": "A sheet of punched paper that could play Gershwin: the Pianola craze, the Supreme Court case that got songwriters paid, and the roll inside your music software.",
-   "topics": [
-    "Music",
-    "Sound"
-   ],
-   "words": 3451,
-   "sources": 45,
-   "added": "2026-12-31",
-   "image": "https://deepdive.cold.fyi/img/playerpiano.webp"
-  },
   {
    "name": "The Ticket",
    "url": "https://tickets.cold.fyi/",
@@ -86,6 +58,34 @@
    "sources": 95,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/claw.webp"
+  },
+  {
+   "name": "The Slot",
+   "url": "https://slot.cold.fyi/",
+   "number": 50,
+   "about": "Bet 20, win 8, hear a fanfare: Charles Fey's bell, the chip that decides, recorded coins, pachinko, pokies, and what the machine keeps.",
+   "topics": [
+    "Oddballs",
+    "Sound"
+   ],
+   "words": 6605,
+   "sources": 81,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/slot.webp"
+  },
+  {
+   "name": "The Player Piano",
+   "url": "https://playerpiano.cold.fyi/",
+   "number": 49,
+   "about": "A sheet of punched paper that could play Gershwin: the Pianola craze, the court case that got songwriters paid, Hedy Lamarr's torpedo, and what the free one on the curb is worth.",
+   "topics": [
+    "Music",
+    "Sound"
+   ],
+   "words": 6967,
+   "sources": 98,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/playerpiano.webp"
   },
   {
    "name": "The Jukebox",
