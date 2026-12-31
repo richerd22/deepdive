@@ -637,9 +637,9 @@
    "Music",
    "Oddballs"
   ],
-  "keys": "jukebox juke box wurlitzer 1015 bubbler seeburg rock-ola ami rowe nickel phonograph louis glass operator route wallbox title strip tormat select-o-matic 45 rpm 78 billboard chart race records mob mcclellan lansky royalties ascap bmi jukebox license office copyright exemption panoram soundies scopitone multiphone silent record touchtunes fast pass digital jukebox sega bal-ami happy days",
-  "words": 7742,
-  "sources": 150
+  "keys": "jukebox juke box wurlitzer 1015 bubbler seeburg rock-ola ami rowe nickel phonograph louis glass operator route wallbox title strip tormat select-o-matic 45 rpm 78 billboard chart race records mob mcclellan lansky royalties ascap bmi jukebox license office copyright exemption panoram soundies scopitone multiphone silent record touchtunes fast pass digital jukebox sega bal-ami happy days most played songs crazy patsy cline hound dog top 40",
+  "words": 8063,
+  "sources": 153
  },
  {
   "slug": "photobooth",
@@ -665,9 +665,9 @@
    "Oddballs",
    "City"
   ],
-  "keys": "claw machine crane game ufo catcher rigged digger erie miami johnson act skill crane prize arcade lobster zone labubu fake toy story japan how to win largest",
-  "words": 7261,
-  "sources": 118
+  "keys": "claw machine crane game ufo catcher rigged digger erie miami johnson act skill crane prize arcade lobster zone labubu fake toy story japan how to win largest start business franchise route cost",
+  "words": 7659,
+  "sources": 125
  },
  {
   "slug": "encore",
@@ -694,8 +694,8 @@
    "Sound"
   ],
   "keys": "player piano pianola piano roll welte duo-art ampico nickelodeon nancarrow midi disklavier white-smith apollo qrs mechanical royalty gershwin duke ellington hedy lamarr antheil torpedo sousa orchestrion violin value restoration cost spirio steinway westworld vonnegut",
-  "words": 7483,
-  "sources": 103
+  "words": 7556,
+  "sources": 104
  },
  {
   "slug": "slot",
@@ -708,7 +708,21 @@
    "Sound"
   ],
   "keys": "slot machine liberty bell fruit machine bar symbol virtual reel near miss losses disguised as wins key of c casino hold payback jackpot helpline pachinko pokies megabucks wheel of fortune buffalo coins ticket casino design clocks johnson act own malfunction skill game pennsylvania gas station airport las vegas",
-  "words": 7115,
-  "sources": 87
+  "words": 7275,
+  "sources": 93
+ },
+ {
+  "slug": "trailer",
+  "name": "The Trailer",
+  "no": 51,
+  "added": "2026-12-31",
+  "line": "The first one was for a Broadway musical. The voice, the braam, the sad cover song, the green card, the wait, and the scene that isn't in the movie.",
+  "topics": [
+   "Shows",
+   "Oddballs"
+  ],
+  "keys": "movie trailer preview teaser braam inception sound in a world don lafontaine green band red band trailer house national screen service lawlor kuehn hitchcock psycho phantom menace most viewed spider-man gta length amc previews wait yesterday lawsuit ana de armas recut shining ai fake trailer music cover song creep two steps from hell",
+  "words": 6389,
+  "sources": 70
  }
 ]
