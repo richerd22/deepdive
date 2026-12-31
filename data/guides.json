@@ -626,5 +626,47 @@
   "keys": "movie movies film cinema theater screenplay script writers guild credits set gaffer martini novelization comic adaptation 35mm 70mm imax vistavision projector platter cue mark dcp kdm amc a-list moviepass popcorn bucket odyssey foley wilhelm screenx 4dx dolby cinema laser 3d 16mm recliner box office comscore cinemascore independent theater met opera live q&a eras tour casting oscar storyboard georgia tax credit nitrate silent film rpx xd",
   "words": 22393,
   "sources": 384
+ },
+ {
+  "slug": "jukebox",
+  "name": "The Jukebox",
+  "no": 45,
+  "added": "2026-12-31",
+  "line": "The bar never owned it.",
+  "topics": [
+   "Music",
+   "Oddballs"
+  ],
+  "keys": "jukebox juke box wurlitzer 1015 bubbler seeburg rock-ola ami rowe nickel phonograph louis glass operator route wallbox title strip tormat select-o-matic 45 rpm 78 billboard chart race records mob mcclellan lansky royalties ascap bmi jukebox license office copyright exemption panoram soundies scopitone multiphone silent record touchtunes fast pass digital jukebox sega bal-ami happy days",
+  "words": 7605,
+  "sources": 146
+ },
+ {
+  "slug": "photobooth",
+  "name": "The Photo Booth",
+  "no": 46,
+  "added": "2026-12-31",
+  "line": "A darkroom the size of a wardrobe: how a strip develops with no film, why it is four poses, and who keeps the last few hundred real ones alive.",
+  "topics": [
+   "Oddballs",
+   "Shows"
+  ],
+  "keys": "photo booth photobooth photomaton strip analog chemical purikura four cut passport photo wedding booth direct positive",
+  "words": 5245,
+  "sources": 92
+ },
+ {
+  "slug": "claw",
+  "name": "The Claw",
+  "no": 47,
+  "added": "2026-12-31",
+  "line": "A toy steam shovel, a box of nickels, an FBI raid and a circuit board that decides how hard to squeeze: how claw machines work and who sets the odds.",
+  "topics": [
+   "Oddballs",
+   "City"
+  ],
+  "keys": "claw machine crane game ufo catcher rigged digger erie miami johnson act skill crane prize arcade",
+  "words": 5148,
+  "sources": 82
  }
 ]

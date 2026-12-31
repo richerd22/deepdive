@@ -1,8 +1,8 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 46,
- "words": 1287610,
+ "count": 49,
+ "words": 1305608,
  "guides": [
   {
    "name": "The Ticket",
@@ -16,6 +16,48 @@
    "words": 4861,
    "added": "2026-10-19",
    "image": "https://deepdive.cold.fyi/img/tickets.webp"
+  },
+  {
+   "name": "The Claw",
+   "url": "https://claw.cold.fyi/",
+   "number": 47,
+   "about": "A toy steam shovel, a box of nickels, an FBI raid and a circuit board that decides how hard to squeeze: how claw machines work and who sets the odds.",
+   "topics": [
+    "Oddballs",
+    "City"
+   ],
+   "words": 5148,
+   "sources": 82,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/claw.webp"
+  },
+  {
+   "name": "The Photo Booth",
+   "url": "https://photobooth.cold.fyi/",
+   "number": 46,
+   "about": "A darkroom the size of a wardrobe: how a strip develops with no film, why it is four poses, and who keeps the last few hundred real ones alive.",
+   "topics": [
+    "Oddballs",
+    "Shows"
+   ],
+   "words": 5245,
+   "sources": 92,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/photobooth.webp"
+  },
+  {
+   "name": "The Jukebox",
+   "url": "https://jukebox.cold.fyi/",
+   "number": 45,
+   "about": "The bar never owned it.",
+   "topics": [
+    "Music",
+    "Oddballs"
+   ],
+   "words": 7605,
+   "sources": 146,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/jukebox.webp"
   },
   {
    "name": "Office of Pen Amnesty",
