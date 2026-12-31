@@ -1,8 +1,8 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 53,
- "words": 1370335,
+ "count": 54,
+ "words": 1381451,
  "guides": [
   {
    "name": "The Ticket",
@@ -42,6 +42,20 @@
    "words": 10918,
    "added": "2026-10-11",
    "image": "https://deepdive.cold.fyi/img/penamnesty.webp"
+  },
+  {
+   "name": "The Drive-In",
+   "url": "https://drivein.cold.fyi/",
+   "number": 52,
+   "about": "A wall, a light and a hill. The first one, the patent on a slope, the speaker on the pole, who was kept out, the Twister story, and how to go to one that's left.",
+   "topics": [
+    "Shows",
+    "Oddballs"
+   ],
+   "words": 11116,
+   "sources": 128,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/drivein.webp"
   },
   {
    "name": "The Trailer",
