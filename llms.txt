@@ -8,7 +8,7 @@ Every passage in every guide, with links: https://deepdive.cold.fyi/passages.jso
 ## Guides
 
 - [The Ticket](https://tickets.cold.fyi/): How a concert ticket gets to a fan, and who takes a cut on the way. About 4,861 words.
-- [The Encore](https://encore.cold.fyi/): They said goodnight and the lights are still down: opera crowds, paid clappers, a 74-year ban, Elvis's getaway car and the line on the setlist. About 7,276 words.
+- [The Encore](https://encore.cold.fyi/): They said goodnight and the lights are still down: opera crowds, paid clappers, a 74-year ban, Elvis's getaway car and the line on the setlist. About 10,708 words.
 - [Office of Pen Amnesty](https://penamnesty.cold.fyi/): Drug rep pens, pill clocks and why they vanished. About 10,918 words.
 - [The Trailer](https://trailer.cold.fyi/): The first one was for a Broadway musical. The voice, the braam, the sad cover song, the green card, the wait, and the scene that isn't in the movie. About 11,390 words.
 - [The Claw](https://claw.cold.fyi/): A toy steam shovel, a box of nickels, an FBI raid and a circuit board that decides how hard to squeeze: how claw machines work and who sets the odds. About 11,465 words.

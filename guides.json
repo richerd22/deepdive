@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 53,
- "words": 1366903,
+ "words": 1370335,
  "guides": [
   {
    "name": "The Ticket",
@@ -26,8 +26,8 @@
     "Shows",
     "Music"
    ],
-   "words": 7276,
-   "sources": 95,
+   "words": 10708,
+   "sources": 153,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/encore.webp"
   },
