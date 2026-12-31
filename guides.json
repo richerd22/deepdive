@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 53,
- "words": 1362848,
+ "words": 1366903,
  "guides": [
   {
    "name": "The Ticket",
@@ -30,20 +30,6 @@
    "sources": 95,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/encore.webp"
-  },
-  {
-   "name": "The Photo Booth",
-   "url": "https://photobooth.cold.fyi/",
-   "number": 46,
-   "about": "A darkroom the size of a wardrobe: how a strip develops with no film, why it is four poses, and who keeps the last few hundred real ones alive.",
-   "topics": [
-    "Oddballs",
-    "Shows"
-   ],
-   "words": 7947,
-   "sources": 134,
-   "added": "2026-12-31",
-   "image": "https://deepdive.cold.fyi/img/photobooth.webp"
   },
   {
    "name": "Office of Pen Amnesty",
@@ -84,6 +70,20 @@
    "sources": 182,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/claw.webp"
+  },
+  {
+   "name": "The Photo Booth",
+   "url": "https://photobooth.cold.fyi/",
+   "number": 46,
+   "about": "A darkroom the size of a wardrobe: how a strip develops with no film, why it is four poses, and who keeps the last few hundred real ones alive.",
+   "topics": [
+    "Oddballs",
+    "Shows"
+   ],
+   "words": 12002,
+   "sources": 198,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/photobooth.webp"
   },
   {
    "name": "The Slot",
