@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 53,
- "words": 1338241,
+ "words": 1343032,
  "guides": [
   {
    "name": "The Ticket",
@@ -18,20 +18,6 @@
    "image": "https://deepdive.cold.fyi/img/tickets.webp"
   },
   {
-   "name": "The Trailer",
-   "url": "https://trailer.cold.fyi/",
-   "number": 51,
-   "about": "The first one was for a Broadway musical. The voice, the braam, the sad cover song, the green card, the wait, and the scene that isn't in the movie.",
-   "topics": [
-    "Shows",
-    "Oddballs"
-   ],
-   "words": 6389,
-   "sources": 70,
-   "added": "2026-12-31",
-   "image": "https://deepdive.cold.fyi/img/trailer.webp"
-  },
-  {
    "name": "The Encore",
    "url": "https://encore.cold.fyi/",
    "number": 48,
@@ -40,10 +26,24 @@
     "Shows",
     "Music"
    ],
-   "words": 6578,
-   "sources": 87,
+   "words": 7276,
+   "sources": 95,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/encore.webp"
+  },
+  {
+   "name": "The Trailer",
+   "url": "https://trailer.cold.fyi/",
+   "number": 51,
+   "about": "The first one was for a Broadway musical. The voice, the braam, the sad cover song, the green card, the wait, and the scene that isn't in the movie.",
+   "topics": [
+    "Shows",
+    "Oddballs"
+   ],
+   "words": 7344,
+   "sources": 84,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/trailer.webp"
   },
   {
    "name": "The Photo Booth",
@@ -54,10 +54,24 @@
     "Oddballs",
     "Shows"
    ],
-   "words": 7111,
-   "sources": 121,
+   "words": 7947,
+   "sources": 134,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/photobooth.webp"
+  },
+  {
+   "name": "The Claw",
+   "url": "https://claw.cold.fyi/",
+   "number": 47,
+   "about": "A toy steam shovel, a box of nickels, an FBI raid and a circuit board that decides how hard to squeeze: how claw machines work and who sets the odds.",
+   "topics": [
+    "Oddballs",
+    "City"
+   ],
+   "words": 7974,
+   "sources": 127,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/claw.webp"
   },
   {
    "name": "The Slot",
@@ -68,8 +82,8 @@
     "Oddballs",
     "Sound"
    ],
-   "words": 7275,
-   "sources": 93,
+   "words": 7985,
+   "sources": 106,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/slot.webp"
   },
@@ -82,24 +96,10 @@
     "Music",
     "Sound"
    ],
-   "words": 7556,
-   "sources": 104,
+   "words": 8209,
+   "sources": 114,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/playerpiano.webp"
-  },
-  {
-   "name": "The Claw",
-   "url": "https://claw.cold.fyi/",
-   "number": 47,
-   "about": "A toy steam shovel, a box of nickels, an FBI raid and a circuit board that decides how hard to squeeze: how claw machines work and who sets the odds.",
-   "topics": [
-    "Oddballs",
-    "City"
-   ],
-   "words": 7659,
-   "sources": 125,
-   "added": "2026-12-31",
-   "image": "https://deepdive.cold.fyi/img/claw.webp"
   },
   {
    "name": "The Jukebox",
@@ -110,8 +110,8 @@
     "Music",
     "Oddballs"
    ],
-   "words": 8063,
-   "sources": 153,
+   "words": 8687,
+   "sources": 161,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/jukebox.webp"
   },
