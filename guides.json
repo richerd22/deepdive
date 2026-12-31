@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 53,
- "words": 1358804,
+ "words": 1362848,
  "guides": [
   {
    "name": "The Ticket",
@@ -44,20 +44,6 @@
    "sources": 134,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/photobooth.webp"
-  },
-  {
-   "name": "The Player Piano",
-   "url": "https://playerpiano.cold.fyi/",
-   "number": 49,
-   "about": "A sheet of punched paper that could play Gershwin: the Pianola craze, the court case that got songwriters paid, Hedy Lamarr's torpedo, and what the free one on the curb is worth.",
-   "topics": [
-    "Music",
-    "Sound"
-   ],
-   "words": 8209,
-   "sources": 114,
-   "added": "2026-12-31",
-   "image": "https://deepdive.cold.fyi/img/playerpiano.webp"
   },
   {
    "name": "Office of Pen Amnesty",
@@ -112,6 +98,20 @@
    "sources": 167,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/slot.webp"
+  },
+  {
+   "name": "The Player Piano",
+   "url": "https://playerpiano.cold.fyi/",
+   "number": 49,
+   "about": "A sheet of punched paper that could play Gershwin: the Pianola craze, the court case that got songwriters paid, Hedy Lamarr's torpedo, and what the free one on the curb is worth.",
+   "topics": [
+    "Music",
+    "Sound"
+   ],
+   "words": 12253,
+   "sources": 189,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/playerpiano.webp"
   },
   {
    "name": "The Jukebox",
