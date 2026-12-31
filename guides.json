@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 52,
- "words": 1325833,
+ "words": 1330900,
  "guides": [
   {
    "name": "The Ticket",
@@ -26,8 +26,8 @@
     "Shows",
     "Music"
    ],
-   "words": 5287,
-   "sources": 70,
+   "words": 6578,
+   "sources": 87,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/encore.webp"
   },
@@ -40,24 +40,10 @@
     "Oddballs",
     "Shows"
    ],
-   "words": 5713,
-   "sources": 100,
+   "words": 7111,
+   "sources": 121,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/photobooth.webp"
-  },
-  {
-   "name": "The Claw",
-   "url": "https://claw.cold.fyi/",
-   "number": 47,
-   "about": "A toy steam shovel, a box of nickels, an FBI raid and a circuit board that decides how hard to squeeze: how claw machines work and who sets the odds.",
-   "topics": [
-    "Oddballs",
-    "City"
-   ],
-   "words": 5909,
-   "sources": 95,
-   "added": "2026-12-31",
-   "image": "https://deepdive.cold.fyi/img/claw.webp"
   },
   {
    "name": "The Slot",
@@ -68,10 +54,24 @@
     "Oddballs",
     "Sound"
    ],
-   "words": 6605,
-   "sources": 81,
+   "words": 7115,
+   "sources": 87,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/slot.webp"
+  },
+  {
+   "name": "The Claw",
+   "url": "https://claw.cold.fyi/",
+   "number": 47,
+   "about": "A toy steam shovel, a box of nickels, an FBI raid and a circuit board that decides how hard to squeeze: how claw machines work and who sets the odds.",
+   "topics": [
+    "Oddballs",
+    "City"
+   ],
+   "words": 7261,
+   "sources": 118,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/claw.webp"
   },
   {
    "name": "The Player Piano",
@@ -82,8 +82,8 @@
     "Music",
     "Sound"
    ],
-   "words": 6967,
-   "sources": 98,
+   "words": 7483,
+   "sources": 103,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/playerpiano.webp"
   },
