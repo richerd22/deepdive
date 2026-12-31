@@ -2,7 +2,7 @@
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
  "count": 53,
- "words": 1354835,
+ "words": 1358804,
  "guides": [
   {
    "name": "The Ticket",
@@ -60,20 +60,6 @@
    "image": "https://deepdive.cold.fyi/img/playerpiano.webp"
   },
   {
-   "name": "The Jukebox",
-   "url": "https://jukebox.cold.fyi/",
-   "number": 45,
-   "about": "The bar never owned it.",
-   "topics": [
-    "Music",
-    "Oddballs"
-   ],
-   "words": 8687,
-   "sources": 161,
-   "added": "2026-12-31",
-   "image": "https://deepdive.cold.fyi/img/jukebox.webp"
-  },
-  {
    "name": "Office of Pen Amnesty",
    "url": "https://penamnesty.cold.fyi/",
    "number": 1,
@@ -126,6 +112,20 @@
    "sources": 167,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/slot.webp"
+  },
+  {
+   "name": "The Jukebox",
+   "url": "https://jukebox.cold.fyi/",
+   "number": 45,
+   "about": "The bar never owned it.",
+   "topics": [
+    "Music",
+    "Oddballs"
+   ],
+   "words": 12656,
+   "sources": 223,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/jukebox.webp"
   },
   {
    "name": "The Announcer",
