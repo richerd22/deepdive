@@ -1,9 +1,23 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 49,
- "words": 1305608,
+ "count": 50,
+ "words": 1311511,
  "guides": [
+  {
+   "name": "The Encore",
+   "url": "https://encore.cold.fyi/",
+   "number": 48,
+   "about": "They said goodnight and the lights are still down: opera crowds, paid clappers, a 74-year ban, Elvis's getaway car and the line on the setlist.",
+   "topics": [
+    "Shows",
+    "Music"
+   ],
+   "words": 4612,
+   "sources": 57,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/encore.webp"
+  },
   {
    "name": "The Ticket",
    "url": "https://tickets.cold.fyi/",
@@ -18,20 +32,6 @@
    "image": "https://deepdive.cold.fyi/img/tickets.webp"
   },
   {
-   "name": "The Claw",
-   "url": "https://claw.cold.fyi/",
-   "number": 47,
-   "about": "A toy steam shovel, a box of nickels, an FBI raid and a circuit board that decides how hard to squeeze: how claw machines work and who sets the odds.",
-   "topics": [
-    "Oddballs",
-    "City"
-   ],
-   "words": 5148,
-   "sources": 82,
-   "added": "2026-12-31",
-   "image": "https://deepdive.cold.fyi/img/claw.webp"
-  },
-  {
    "name": "The Photo Booth",
    "url": "https://photobooth.cold.fyi/",
    "number": 46,
@@ -40,10 +40,24 @@
     "Oddballs",
     "Shows"
    ],
-   "words": 5245,
-   "sources": 92,
+   "words": 5713,
+   "sources": 100,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/photobooth.webp"
+  },
+  {
+   "name": "The Claw",
+   "url": "https://claw.cold.fyi/",
+   "number": 47,
+   "about": "A toy steam shovel, a box of nickels, an FBI raid and a circuit board that decides how hard to squeeze: how claw machines work and who sets the odds.",
+   "topics": [
+    "Oddballs",
+    "City"
+   ],
+   "words": 5909,
+   "sources": 95,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/claw.webp"
   },
   {
    "name": "The Jukebox",
@@ -54,8 +68,8 @@
     "Music",
     "Oddballs"
    ],
-   "words": 7605,
-   "sources": 146,
+   "words": 7667,
+   "sources": 148,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/jukebox.webp"
   },

@@ -638,8 +638,8 @@
    "Oddballs"
   ],
   "keys": "jukebox juke box wurlitzer 1015 bubbler seeburg rock-ola ami rowe nickel phonograph louis glass operator route wallbox title strip tormat select-o-matic 45 rpm 78 billboard chart race records mob mcclellan lansky royalties ascap bmi jukebox license office copyright exemption panoram soundies scopitone multiphone silent record touchtunes fast pass digital jukebox sega bal-ami happy days",
-  "words": 7605,
-  "sources": 146
+  "words": 7667,
+  "sources": 148
  },
  {
   "slug": "photobooth",
@@ -652,8 +652,8 @@
    "Shows"
   ],
   "keys": "photo booth photobooth photomaton strip analog chemical purikura four cut passport photo wedding booth direct positive",
-  "words": 5245,
-  "sources": 92
+  "words": 5713,
+  "sources": 100
  },
  {
   "slug": "claw",
@@ -666,7 +666,21 @@
    "City"
   ],
   "keys": "claw machine crane game ufo catcher rigged digger erie miami johnson act skill crane prize arcade",
-  "words": 5148,
-  "sources": 82
+  "words": 5909,
+  "sources": 95
+ },
+ {
+  "slug": "encore",
+  "name": "The Encore",
+  "no": 48,
+  "added": "2026-12-31",
+  "line": "They said goodnight and the lights are still down: opera crowds, paid clappers, a 74-year ban, Elvis's getaway car and the line on the setlist.",
+  "topics": [
+   "Shows",
+   "Music"
+  ],
+  "keys": "encore concert band comes back claque paid applause curtain call elvis has left the building curfew clapping ovation setlist",
+  "words": 4612,
+  "sources": 57
  }
 ]
