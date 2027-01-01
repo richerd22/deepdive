@@ -1,6 +1,6 @@
 # Deepdive
 
-> All 54 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
+> All 55 cold.fyi deep dives in one place: cited longreads on how things work, from concert tickets and fire alarms to hold music and ice cream trucks. Searchable, sorted by length.
 
 Machine-readable list: https://deepdive.cold.fyi/guides.json
 Every passage in every guide, with links: https://deepdive.cold.fyi/passages.json (full text in each guide's /finds.json)
@@ -17,6 +17,7 @@ Every passage in every guide, with links: https://deepdive.cold.fyi/passages.jso
 - [The Slot](https://slot.cold.fyi/): Bet 20, win 8, hear a fanfare: Charles Fey's bell, the chip that decides, recorded coins, pachinko, pokies, and what the machine keeps. About 12,251 words.
 - [The Player Piano](https://playerpiano.cold.fyi/): A sheet of punched paper that could play Gershwin: the Pianola craze, the court case that got songwriters paid, Hedy Lamarr's torpedo, and what the free one on the curb is worth. About 12,253 words.
 - [The Jukebox](https://jukebox.cold.fyi/): The bar never owned it. About 12,656 words.
+- [The Mascot](https://mascot.cold.fyi/): It started with a word for a witch. Who's in the suit, how hot it gets, what it pays, the fights, the lawsuits, the goat who lost his rank and the monkey who became mayor. About 14,513 words.
 - [The Announcer](https://announcer.cold.fyi/): Somebody stood in a booth and said every number. About 14,991 words.
 - [The Merch](https://merch.cold.fyi/): The band T-shirt economy. About 15,161 words.
 - [The Split](https://split.cold.fyi/): How a song gets paid. About 15,372 words.

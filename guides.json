@@ -1,8 +1,8 @@
 {
  "name": "Deepdive",
  "url": "https://deepdive.cold.fyi/",
- "count": 54,
- "words": 1381451,
+ "count": 55,
+ "words": 1395964,
  "guides": [
   {
    "name": "The Ticket",
@@ -140,6 +140,20 @@
    "sources": 223,
    "added": "2026-12-31",
    "image": "https://deepdive.cold.fyi/img/jukebox.webp"
+  },
+  {
+   "name": "The Mascot",
+   "url": "https://mascot.cold.fyi/",
+   "number": 53,
+   "about": "It started with a word for a witch. Who's in the suit, how hot it gets, what it pays, the fights, the lawsuits, the goat who lost his rank and the monkey who became mayor.",
+   "topics": [
+    "Shows",
+    "Oddballs"
+   ],
+   "words": 14513,
+   "sources": 58,
+   "added": "2026-12-31",
+   "image": "https://deepdive.cold.fyi/img/mascot.webp"
   },
   {
    "name": "The Announcer",
